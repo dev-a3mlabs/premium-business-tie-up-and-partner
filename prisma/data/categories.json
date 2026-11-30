@@ -1,0 +1,4551 @@
+{
+  "categories": [
+    {
+      "id": "cat-01",
+      "slug": "corporate-strategy-business-advisory",
+      "name": "Corporate Strategy & Business Advisory",
+      "description": "Independent advisors supporting strategy, planning, expansion, and corporate transactions.",
+      "icon": "strategy",
+      "order": 1,
+      "active": true,
+      "seoTitle": "Corporate Strategy & Business Advisory — Find Specialists | Nexora",
+      "seoDescription": "Independent advisors supporting strategy, planning, expansion, and corporate transactions."
+    },
+    {
+      "id": "cat-02",
+      "slug": "management-consulting",
+      "name": "Management Consulting",
+      "description": "Consultancies improving operations, organizational performance, and program delivery.",
+      "icon": "consulting",
+      "order": 2,
+      "active": true,
+      "seoTitle": "Management Consulting — Find Specialists | Nexora",
+      "seoDescription": "Consultancies improving operations, organizational performance, and program delivery."
+    },
+    {
+      "id": "cat-03",
+      "slug": "legal-affairs-law-firms",
+      "name": "Legal Affairs & Law Firms",
+      "description": "Law firms and legal specialists for corporate, commercial, and regulatory matters.",
+      "icon": "legal",
+      "order": 3,
+      "active": true,
+      "seoTitle": "Legal Affairs & Law Firms — Find Specialists | Nexora",
+      "seoDescription": "Law firms and legal specialists for corporate, commercial, and regulatory matters."
+    },
+    {
+      "id": "cat-04",
+      "slug": "compliance-risk-governance",
+      "name": "Compliance, Risk & Governance",
+      "description": "Specialists in regulatory compliance, enterprise risk, and governance frameworks.",
+      "icon": "compliance",
+      "order": 4,
+      "active": true,
+      "seoTitle": "Compliance, Risk & Governance — Find Specialists | Nexora",
+      "seoDescription": "Specialists in regulatory compliance, enterprise risk, and governance frameworks."
+    },
+    {
+      "id": "cat-05",
+      "slug": "accounting-taxation-auditing",
+      "name": "Accounting, Taxation & Auditing",
+      "description": "Accounting firms and auditors covering bookkeeping, tax, assurance, and payroll.",
+      "icon": "accounting",
+      "order": 5,
+      "active": true,
+      "seoTitle": "Accounting, Taxation & Auditing — Find Specialists | Nexora",
+      "seoDescription": "Accounting firms and auditors covering bookkeeping, tax, assurance, and payroll."
+    },
+    {
+      "id": "cat-06",
+      "slug": "corporate-finance-cfo-services",
+      "name": "Corporate Finance & CFO Services",
+      "description": "Virtual CFOs and corporate finance advisors for planning, valuation, and reporting.",
+      "icon": "finance",
+      "order": 6,
+      "active": true,
+      "seoTitle": "Corporate Finance & CFO Services — Find Specialists | Nexora",
+      "seoDescription": "Virtual CFOs and corporate finance advisors for planning, valuation, and reporting."
+    },
+    {
+      "id": "cat-07",
+      "slug": "wealth-management-investment-advisory",
+      "name": "Wealth Management & Investment Advisory",
+      "description": "Regulated wealth managers and investment advisors. Credentials shown where supplied — no guaranteed returns.",
+      "icon": "wealth",
+      "order": 7,
+      "active": true,
+      "seoTitle": "Wealth Management & Investment Advisory — Find Specialists | Nexora",
+      "seoDescription": "Regulated wealth managers and investment advisors. Credentials shown where supplied — no guaranteed returns."
+    },
+    {
+      "id": "cat-08",
+      "slug": "banking-lending-credit-solutions",
+      "name": "Banking, Lending & Credit Solutions",
+      "description": "Corporate banking contacts, lenders, and credit specialists. Roles are disclosed per provider.",
+      "icon": "banking",
+      "order": 8,
+      "active": true,
+      "seoTitle": "Banking, Lending & Credit Solutions — Find Specialists | Nexora",
+      "seoDescription": "Corporate banking contacts, lenders, and credit specialists. Roles are disclosed per provider."
+    },
+    {
+      "id": "cat-09",
+      "slug": "insurance-employee-benefits",
+      "name": "Insurance & Employee Benefits",
+      "description": "Commercial insurance brokers and employee benefits consultants.",
+      "icon": "insurance",
+      "order": 9,
+      "active": true,
+      "seoTitle": "Insurance & Employee Benefits — Find Specialists | Nexora",
+      "seoDescription": "Commercial insurance brokers and employee benefits consultants."
+    },
+    {
+      "id": "cat-10",
+      "slug": "fundraising-investors-capital-connections",
+      "name": "Fundraising, Investors & Capital Connections",
+      "description": "Advisors and networks that facilitate investor introductions. Funding is never guaranteed.",
+      "icon": "fundraising",
+      "order": 10,
+      "active": true,
+      "seoTitle": "Fundraising, Investors & Capital Connections — Find Specialists | Nexora",
+      "seoDescription": "Advisors and networks that facilitate investor introductions. Funding is never guaranteed."
+    },
+    {
+      "id": "cat-11",
+      "slug": "digital-marketing-performance-advertising",
+      "name": "Digital Marketing & Performance Advertising",
+      "description": "Agencies for SEO, organic traffic, performance marketing, and lead generation.",
+      "icon": "digital-marketing",
+      "order": 11,
+      "active": true,
+      "seoTitle": "Digital Marketing & Performance Advertising — Find Specialists | Nexora",
+      "seoDescription": "Agencies for SEO, organic traffic, performance marketing, and lead generation."
+    },
+    {
+      "id": "cat-12",
+      "slug": "social-media-content-marketing",
+      "name": "Social Media & Content Marketing",
+      "description": "Content strategy, social management, email, influencer, and automation specialists.",
+      "icon": "social",
+      "order": 12,
+      "active": true,
+      "seoTitle": "Social Media & Content Marketing — Find Specialists | Nexora",
+      "seoDescription": "Content strategy, social management, email, influencer, and automation specialists."
+    },
+    {
+      "id": "cat-13",
+      "slug": "branding-design-creative-agencies",
+      "name": "Branding, Design & Creative Agencies",
+      "description": "Brand identity, design, and creative production studios.",
+      "icon": "branding",
+      "order": 13,
+      "active": true,
+      "seoTitle": "Branding, Design & Creative Agencies — Find Specialists | Nexora",
+      "seoDescription": "Brand identity, design, and creative production studios."
+    },
+    {
+      "id": "cat-14",
+      "slug": "public-relations-media-communications",
+      "name": "Public Relations, Media & Communications",
+      "description": "PR agencies and communications specialists for reputation and media relations.",
+      "icon": "pr",
+      "order": 14,
+      "active": true,
+      "seoTitle": "Public Relations, Media & Communications — Find Specialists | Nexora",
+      "seoDescription": "PR agencies and communications specialists for reputation and media relations."
+    },
+    {
+      "id": "cat-15",
+      "slug": "sales-lead-generation-business-development",
+      "name": "Sales, Lead Generation & Business Development",
+      "description": "Outsourced sales teams, appointment setters, and channel development specialists.",
+      "icon": "sales",
+      "order": 15,
+      "active": true,
+      "seoTitle": "Sales, Lead Generation & Business Development — Find Specialists | Nexora",
+      "seoDescription": "Outsourced sales teams, appointment setters, and channel development specialists."
+    },
+    {
+      "id": "cat-16",
+      "slug": "customer-experience-customer-support",
+      "name": "Customer Experience & Customer Support",
+      "description": "Support outsourcing, contact centres, and customer experience consultants.",
+      "icon": "cx",
+      "order": 16,
+      "active": true,
+      "seoTitle": "Customer Experience & Customer Support — Find Specialists | Nexora",
+      "seoDescription": "Support outsourcing, contact centres, and customer experience consultants."
+    },
+    {
+      "id": "cat-17",
+      "slug": "business-process-outsourcing-back-office",
+      "name": "Business Process Outsourcing & Back Office",
+      "description": "BPO providers covering back office, data processing, and administrative support.",
+      "icon": "bpo",
+      "order": 17,
+      "active": true,
+      "seoTitle": "Business Process Outsourcing & Back Office — Find Specialists | Nexora",
+      "seoDescription": "BPO providers covering back office, data processing, and administrative support."
+    },
+    {
+      "id": "cat-18",
+      "slug": "human-resources-recruitment",
+      "name": "Human Resources & Recruitment",
+      "description": "Recruiters, executive search, HR consultancies, and payroll providers.",
+      "icon": "hr",
+      "order": 18,
+      "active": true,
+      "seoTitle": "Human Resources & Recruitment — Find Specialists | Nexora",
+      "seoDescription": "Recruiters, executive search, HR consultancies, and payroll providers."
+    },
+    {
+      "id": "cat-19",
+      "slug": "training-coaching-education",
+      "name": "Training, Coaching & Education",
+      "description": "Corporate trainers, coaches, and learning providers.",
+      "icon": "training",
+      "order": 19,
+      "active": true,
+      "seoTitle": "Training, Coaching & Education — Find Specialists | Nexora",
+      "seoDescription": "Corporate trainers, coaches, and learning providers."
+    },
+    {
+      "id": "cat-20",
+      "slug": "software-development-digital-products",
+      "name": "Software Development & Digital Products",
+      "description": "Software houses building web, mobile, SaaS, and integration products.",
+      "icon": "software",
+      "order": 20,
+      "active": true,
+      "seoTitle": "Software Development & Digital Products — Find Specialists | Nexora",
+      "seoDescription": "Software houses building web, mobile, SaaS, and integration products."
+    },
+    {
+      "id": "cat-21",
+      "slug": "artificial-intelligence-automation",
+      "name": "Artificial Intelligence & Automation",
+      "description": "Specialists in AI implementation, workflow automation, and intelligent document processing.",
+      "icon": "ai",
+      "order": 21,
+      "active": true,
+      "seoTitle": "Artificial Intelligence & Automation — Find Specialists | Nexora",
+      "seoDescription": "Specialists in AI implementation, workflow automation, and intelligent document processing."
+    },
+    {
+      "id": "cat-22",
+      "slug": "it-infrastructure-cloud-managed-services",
+      "name": "IT Infrastructure, Cloud & Managed Services",
+      "description": "Managed IT, cloud migration, infrastructure, and helpdesk providers.",
+      "icon": "cloud",
+      "order": 22,
+      "active": true,
+      "seoTitle": "IT Infrastructure, Cloud & Managed Services — Find Specialists | Nexora",
+      "seoDescription": "Managed IT, cloud migration, infrastructure, and helpdesk providers."
+    },
+    {
+      "id": "cat-23",
+      "slug": "cybersecurity-data-protection",
+      "name": "Cybersecurity & Data Protection",
+      "description": "Security assessments, monitoring, incident response, and data protection specialists.",
+      "icon": "security",
+      "order": 23,
+      "active": true,
+      "seoTitle": "Cybersecurity & Data Protection — Find Specialists | Nexora",
+      "seoDescription": "Security assessments, monitoring, incident response, and data protection specialists."
+    },
+    {
+      "id": "cat-24",
+      "slug": "data-analytics-research-business-intelligence",
+      "name": "Data Analytics, Research & Business Intelligence",
+      "description": "BI, analytics, data engineering, and market research providers.",
+      "icon": "analytics",
+      "order": 24,
+      "active": true,
+      "seoTitle": "Data Analytics, Research & Business Intelligence — Find Specialists | Nexora",
+      "seoDescription": "BI, analytics, data engineering, and market research providers."
+    },
+    {
+      "id": "cat-25",
+      "slug": "e-commerce-online-business-operations",
+      "name": "E-Commerce & Online Business Operations",
+      "description": "Specialists in e-commerce implementation, marketplace management, and online operations.",
+      "icon": "ecommerce",
+      "order": 25,
+      "active": true,
+      "seoTitle": "E-Commerce & Online Business Operations — Find Specialists | Nexora",
+      "seoDescription": "Specialists in e-commerce implementation, marketplace management, and online operations."
+    },
+    {
+      "id": "cat-26",
+      "slug": "payment-technology-financial-infrastructure",
+      "name": "Payment Technology & Financial Infrastructure",
+      "description": "Payment gateways, billing platforms, and financial systems integrators.",
+      "icon": "payments",
+      "order": 26,
+      "active": true,
+      "seoTitle": "Payment Technology & Financial Infrastructure — Find Specialists | Nexora",
+      "seoDescription": "Payment gateways, billing platforms, and financial systems integrators."
+    },
+    {
+      "id": "cat-27",
+      "slug": "procurement-sourcing-vendor-management",
+      "name": "Procurement, Sourcing & Vendor Management",
+      "description": "Consultants and specialists in procurement, sourcing, and vendor management.",
+      "icon": "procurement",
+      "order": 27,
+      "active": true,
+      "seoTitle": "Procurement, Sourcing & Vendor Management — Find Specialists | Nexora",
+      "seoDescription": "Consultants and specialists in procurement, sourcing, and vendor management."
+    },
+    {
+      "id": "cat-28",
+      "slug": "supply-chain-logistics",
+      "name": "Supply Chain & Logistics",
+      "description": "Specialists in freight, warehousing, third-party logistics, and supply chain technology.",
+      "icon": "logistics",
+      "order": 28,
+      "active": true,
+      "seoTitle": "Supply Chain & Logistics — Find Specialists | Nexora",
+      "seoDescription": "Specialists in freight, warehousing, third-party logistics, and supply chain technology."
+    },
+    {
+      "id": "cat-29",
+      "slug": "import-export-international-trade",
+      "name": "Import, Export & International Trade",
+      "description": "Trade consultants, customs brokers, and cross-border expansion specialists.",
+      "icon": "trade",
+      "order": 29,
+      "active": true,
+      "seoTitle": "Import, Export & International Trade — Find Specialists | Nexora",
+      "seoDescription": "Trade consultants, customs brokers, and cross-border expansion specialists."
+    },
+    {
+      "id": "cat-30",
+      "slug": "manufacturing-industrial-services",
+      "name": "Manufacturing & Industrial Services",
+      "description": "Contract manufacturers, industrial sourcing, and production specialists.",
+      "icon": "manufacturing",
+      "order": 30,
+      "active": true,
+      "seoTitle": "Manufacturing & Industrial Services — Find Specialists | Nexora",
+      "seoDescription": "Contract manufacturers, industrial sourcing, and production specialists."
+    },
+    {
+      "id": "cat-31",
+      "slug": "engineering-technical-consulting",
+      "name": "Engineering & Technical Consulting",
+      "description": "Engineering consultancies across mechanical, electrical, civil, and process disciplines.",
+      "icon": "engineering",
+      "order": 31,
+      "active": true,
+      "seoTitle": "Engineering & Technical Consulting — Find Specialists | Nexora",
+      "seoDescription": "Engineering consultancies across mechanical, electrical, civil, and process disciplines."
+    },
+    {
+      "id": "cat-32",
+      "slug": "construction-architecture-interior-design",
+      "name": "Construction, Architecture & Interior Design",
+      "description": "Architects, interior designers, and construction project managers.",
+      "icon": "construction",
+      "order": 32,
+      "active": true,
+      "seoTitle": "Construction, Architecture & Interior Design — Find Specialists | Nexora",
+      "seoDescription": "Architects, interior designers, and construction project managers."
+    },
+    {
+      "id": "cat-33",
+      "slug": "real-estate-commercial-property",
+      "name": "Real Estate & Commercial Property",
+      "description": "Commercial property advisors and specialists in leasing, management, and valuation.",
+      "icon": "realestate",
+      "order": 33,
+      "active": true,
+      "seoTitle": "Real Estate & Commercial Property — Find Specialists | Nexora",
+      "seoDescription": "Commercial property advisors and specialists in leasing, management, and valuation."
+    },
+    {
+      "id": "cat-34",
+      "slug": "facilities-workplace-management",
+      "name": "Facilities & Workplace Management",
+      "description": "Facility management, maintenance, security, and workplace operations providers.",
+      "icon": "facilities",
+      "order": 34,
+      "active": true,
+      "seoTitle": "Facilities & Workplace Management — Find Specialists | Nexora",
+      "seoDescription": "Facility management, maintenance, security, and workplace operations providers."
+    },
+    {
+      "id": "cat-35",
+      "slug": "energy-utilities-sustainability",
+      "name": "Energy, Utilities & Sustainability",
+      "description": "Specialists in energy, renewables, ESG advisory, and carbon accounting.",
+      "icon": "energy",
+      "order": 35,
+      "active": true,
+      "seoTitle": "Energy, Utilities & Sustainability — Find Specialists | Nexora",
+      "seoDescription": "Specialists in energy, renewables, ESG advisory, and carbon accounting."
+    },
+    {
+      "id": "cat-36",
+      "slug": "environmental-health-safety-consulting",
+      "name": "Environmental, Health & Safety Consulting",
+      "description": "EHS consultants covering safety, environmental management, and compliance.",
+      "icon": "ehs",
+      "order": 36,
+      "active": true,
+      "seoTitle": "Environmental, Health & Safety Consulting — Find Specialists | Nexora",
+      "seoDescription": "EHS consultants covering safety, environmental management, and compliance."
+    },
+    {
+      "id": "cat-37",
+      "slug": "healthcare-medical-business-services",
+      "name": "Healthcare & Medical Business Services",
+      "description": "Healthcare business providers. Regulated credentials are displayed where supplied.",
+      "icon": "healthcare",
+      "order": 37,
+      "active": true,
+      "seoTitle": "Healthcare & Medical Business Services — Find Specialists | Nexora",
+      "seoDescription": "Healthcare business providers. Regulated credentials are displayed where supplied."
+    },
+    {
+      "id": "cat-38",
+      "slug": "pharmaceutical-life-sciences",
+      "name": "Pharmaceutical & Life Sciences",
+      "description": "Specialists in pharmaceutical manufacturing, lab services, regulatory affairs, and life sciences.",
+      "icon": "pharma",
+      "order": 38,
+      "active": true,
+      "seoTitle": "Pharmaceutical & Life Sciences — Find Specialists | Nexora",
+      "seoDescription": "Specialists in pharmaceutical manufacturing, lab services, regulatory affairs, and life sciences."
+    },
+    {
+      "id": "cat-39",
+      "slug": "agriculture-food-agribusiness",
+      "name": "Agriculture, Food & Agribusiness",
+      "description": "Specialists in AgriTech, food processing, packaging, and agribusiness supply.",
+      "icon": "agriculture",
+      "order": 39,
+      "active": true,
+      "seoTitle": "Agriculture, Food & Agribusiness — Find Specialists | Nexora",
+      "seoDescription": "Specialists in AgriTech, food processing, packaging, and agribusiness supply."
+    },
+    {
+      "id": "cat-40",
+      "slug": "retail-wholesale-distribution",
+      "name": "Retail, Wholesale & Distribution",
+      "description": "Wholesale suppliers and specialists in retail operations and distribution.",
+      "icon": "retail",
+      "order": 40,
+      "active": true,
+      "seoTitle": "Retail, Wholesale & Distribution — Find Specialists | Nexora",
+      "seoDescription": "Wholesale suppliers and specialists in retail operations and distribution."
+    },
+    {
+      "id": "cat-41",
+      "slug": "automotive-mobility",
+      "name": "Automotive & Mobility",
+      "description": "Automotive suppliers and specialists in fleet management, EV infrastructure, and mobility.",
+      "icon": "automotive",
+      "order": 41,
+      "active": true,
+      "seoTitle": "Automotive & Mobility — Find Specialists | Nexora",
+      "seoDescription": "Automotive suppliers and specialists in fleet management, EV infrastructure, and mobility."
+    },
+    {
+      "id": "cat-42",
+      "slug": "telecommunications-connectivity",
+      "name": "Telecommunications & Connectivity",
+      "description": "Business connectivity, telephony, and network infrastructure providers.",
+      "icon": "telecom",
+      "order": 42,
+      "active": true,
+      "seoTitle": "Telecommunications & Connectivity — Find Specialists | Nexora",
+      "seoDescription": "Business connectivity, telephony, and network infrastructure providers."
+    },
+    {
+      "id": "cat-43",
+      "slug": "travel-hospitality-corporate-events",
+      "name": "Travel, Hospitality & Corporate Events",
+      "description": "Specialists in corporate travel, events, hospitality, and exhibitions.",
+      "icon": "travel",
+      "order": 43,
+      "active": true,
+      "seoTitle": "Travel, Hospitality & Corporate Events — Find Specialists | Nexora",
+      "seoDescription": "Specialists in corporate travel, events, hospitality, and exhibitions."
+    },
+    {
+      "id": "cat-44",
+      "slug": "professional-documentation-translation-localization",
+      "name": "Professional Documentation, Translation & Localization",
+      "description": "Translation, localization, technical writing, and documentation specialists.",
+      "icon": "translation",
+      "order": 44,
+      "active": true,
+      "seoTitle": "Professional Documentation, Translation & Localization — Find Specialists | Nexora",
+      "seoDescription": "Translation, localization, technical writing, and documentation specialists."
+    },
+    {
+      "id": "cat-45",
+      "slug": "business-administration-franchising-specialized-services",
+      "name": "Business Administration, Franchising & Specialized Services",
+      "description": "Specialists in company formation, licensing, franchising, and commercial alliances.",
+      "icon": "franchise",
+      "order": 45,
+      "active": true,
+      "seoTitle": "Business Administration, Franchising & Specialized Services — Find Specialists | Nexora",
+      "seoDescription": "Specialists in company formation, licensing, franchising, and commercial alliances."
+    }
+  ],
+  "subcategories": [
+    {
+      "id": "cat-01-sub-01",
+      "categoryId": "cat-01",
+      "slug": "corporate-strategy",
+      "name": "Corporate Strategy",
+      "description": "",
+      "order": 1,
+      "active": true
+    },
+    {
+      "id": "cat-01-sub-02",
+      "categoryId": "cat-01",
+      "slug": "business-planning",
+      "name": "Business Planning",
+      "description": "",
+      "order": 2,
+      "active": true
+    },
+    {
+      "id": "cat-01-sub-03",
+      "categoryId": "cat-01",
+      "slug": "business-development",
+      "name": "Business Development",
+      "description": "",
+      "order": 3,
+      "active": true
+    },
+    {
+      "id": "cat-01-sub-04",
+      "categoryId": "cat-01",
+      "slug": "market-entry",
+      "name": "Market Entry",
+      "description": "",
+      "order": 4,
+      "active": true
+    },
+    {
+      "id": "cat-01-sub-05",
+      "categoryId": "cat-01",
+      "slug": "business-expansion",
+      "name": "Business Expansion",
+      "description": "",
+      "order": 5,
+      "active": true
+    },
+    {
+      "id": "cat-01-sub-06",
+      "categoryId": "cat-01",
+      "slug": "corporate-restructuring",
+      "name": "Corporate Restructuring",
+      "description": "",
+      "order": 6,
+      "active": true
+    },
+    {
+      "id": "cat-01-sub-07",
+      "categoryId": "cat-01",
+      "slug": "business-process-optimization",
+      "name": "Business Process Optimization",
+      "description": "",
+      "order": 7,
+      "active": true
+    },
+    {
+      "id": "cat-01-sub-08",
+      "categoryId": "cat-01",
+      "slug": "business-feasibility-studies",
+      "name": "Business Feasibility Studies",
+      "description": "",
+      "order": 8,
+      "active": true
+    },
+    {
+      "id": "cat-01-sub-09",
+      "categoryId": "cat-01",
+      "slug": "strategic-alliances",
+      "name": "Strategic Alliances",
+      "description": "",
+      "order": 9,
+      "active": true
+    },
+    {
+      "id": "cat-01-sub-10",
+      "categoryId": "cat-01",
+      "slug": "mergers-acquisitions-advisory",
+      "name": "Mergers & Acquisitions Advisory",
+      "description": "",
+      "order": 10,
+      "active": true
+    },
+    {
+      "id": "cat-02-sub-01",
+      "categoryId": "cat-02",
+      "slug": "management-consultancy",
+      "name": "Management Consultancy",
+      "description": "",
+      "order": 1,
+      "active": true
+    },
+    {
+      "id": "cat-02-sub-02",
+      "categoryId": "cat-02",
+      "slug": "operations-consulting",
+      "name": "Operations Consulting",
+      "description": "",
+      "order": 2,
+      "active": true
+    },
+    {
+      "id": "cat-02-sub-03",
+      "categoryId": "cat-02",
+      "slug": "organizational-transformation",
+      "name": "Organizational Transformation",
+      "description": "",
+      "order": 3,
+      "active": true
+    },
+    {
+      "id": "cat-02-sub-04",
+      "categoryId": "cat-02",
+      "slug": "performance-improvement",
+      "name": "Performance Improvement",
+      "description": "",
+      "order": 4,
+      "active": true
+    },
+    {
+      "id": "cat-02-sub-05",
+      "categoryId": "cat-02",
+      "slug": "change-management",
+      "name": "Change Management",
+      "description": "",
+      "order": 5,
+      "active": true
+    },
+    {
+      "id": "cat-02-sub-06",
+      "categoryId": "cat-02",
+      "slug": "project-management-consulting",
+      "name": "Project Management Consulting",
+      "description": "",
+      "order": 6,
+      "active": true
+    },
+    {
+      "id": "cat-02-sub-07",
+      "categoryId": "cat-02",
+      "slug": "program-management",
+      "name": "Program Management",
+      "description": "",
+      "order": 7,
+      "active": true
+    },
+    {
+      "id": "cat-02-sub-08",
+      "categoryId": "cat-02",
+      "slug": "process-redesign",
+      "name": "Process Redesign",
+      "description": "",
+      "order": 8,
+      "active": true
+    },
+    {
+      "id": "cat-02-sub-09",
+      "categoryId": "cat-02",
+      "slug": "business-continuity-planning",
+      "name": "Business Continuity Planning",
+      "description": "",
+      "order": 9,
+      "active": true
+    },
+    {
+      "id": "cat-02-sub-10",
+      "categoryId": "cat-02",
+      "slug": "corporate-governance-consulting",
+      "name": "Corporate Governance Consulting",
+      "description": "",
+      "order": 10,
+      "active": true
+    },
+    {
+      "id": "cat-03-sub-01",
+      "categoryId": "cat-03",
+      "slug": "corporate-law",
+      "name": "Corporate Law",
+      "description": "",
+      "order": 1,
+      "active": true
+    },
+    {
+      "id": "cat-03-sub-02",
+      "categoryId": "cat-03",
+      "slug": "commercial-contracts",
+      "name": "Commercial Contracts",
+      "description": "",
+      "order": 2,
+      "active": true
+    },
+    {
+      "id": "cat-03-sub-03",
+      "categoryId": "cat-03",
+      "slug": "employment-labour-law",
+      "name": "Employment & Labour Law",
+      "description": "",
+      "order": 3,
+      "active": true
+    },
+    {
+      "id": "cat-03-sub-04",
+      "categoryId": "cat-03",
+      "slug": "intellectual-property",
+      "name": "Intellectual Property",
+      "description": "",
+      "order": 4,
+      "active": true
+    },
+    {
+      "id": "cat-03-sub-05",
+      "categoryId": "cat-03",
+      "slug": "trademark-patent-services",
+      "name": "Trademark & Patent Services",
+      "description": "",
+      "order": 5,
+      "active": true
+    },
+    {
+      "id": "cat-03-sub-06",
+      "categoryId": "cat-03",
+      "slug": "litigation-dispute-support",
+      "name": "Litigation & Dispute Support",
+      "description": "",
+      "order": 6,
+      "active": true
+    },
+    {
+      "id": "cat-03-sub-07",
+      "categoryId": "cat-03",
+      "slug": "regulatory-legal-advice",
+      "name": "Regulatory Legal Advice",
+      "description": "",
+      "order": 7,
+      "active": true
+    },
+    {
+      "id": "cat-03-sub-08",
+      "categoryId": "cat-03",
+      "slug": "privacy-data-protection",
+      "name": "Privacy & Data Protection",
+      "description": "",
+      "order": 8,
+      "active": true
+    },
+    {
+      "id": "cat-03-sub-09",
+      "categoryId": "cat-03",
+      "slug": "legal-documentation",
+      "name": "Legal Documentation",
+      "description": "",
+      "order": 9,
+      "active": true
+    },
+    {
+      "id": "cat-03-sub-10",
+      "categoryId": "cat-03",
+      "slug": "company-secretarial-services",
+      "name": "Company Secretarial Services",
+      "description": "",
+      "order": 10,
+      "active": true
+    },
+    {
+      "id": "cat-04-sub-01",
+      "categoryId": "cat-04",
+      "slug": "regulatory-compliance",
+      "name": "Regulatory Compliance",
+      "description": "",
+      "order": 1,
+      "active": true
+    },
+    {
+      "id": "cat-04-sub-02",
+      "categoryId": "cat-04",
+      "slug": "compliance-audits",
+      "name": "Compliance Audits",
+      "description": "",
+      "order": 2,
+      "active": true
+    },
+    {
+      "id": "cat-04-sub-03",
+      "categoryId": "cat-04",
+      "slug": "enterprise-risk-management",
+      "name": "Enterprise Risk Management",
+      "description": "",
+      "order": 3,
+      "active": true
+    },
+    {
+      "id": "cat-04-sub-04",
+      "categoryId": "cat-04",
+      "slug": "internal-controls",
+      "name": "Internal Controls",
+      "description": "",
+      "order": 4,
+      "active": true
+    },
+    {
+      "id": "cat-04-sub-05",
+      "categoryId": "cat-04",
+      "slug": "corporate-governance",
+      "name": "Corporate Governance",
+      "description": "",
+      "order": 5,
+      "active": true
+    },
+    {
+      "id": "cat-04-sub-06",
+      "categoryId": "cat-04",
+      "slug": "policy-development",
+      "name": "Policy Development",
+      "description": "",
+      "order": 6,
+      "active": true
+    },
+    {
+      "id": "cat-04-sub-07",
+      "categoryId": "cat-04",
+      "slug": "anti-fraud-consulting",
+      "name": "Anti-Fraud Consulting",
+      "description": "",
+      "order": 7,
+      "active": true
+    },
+    {
+      "id": "cat-04-sub-08",
+      "categoryId": "cat-04",
+      "slug": "anti-money-laundering-compliance",
+      "name": "Anti-Money-Laundering Compliance",
+      "description": "",
+      "order": 8,
+      "active": true
+    },
+    {
+      "id": "cat-04-sub-09",
+      "categoryId": "cat-04",
+      "slug": "data-protection-compliance",
+      "name": "Data Protection Compliance",
+      "description": "",
+      "order": 9,
+      "active": true
+    },
+    {
+      "id": "cat-04-sub-10",
+      "categoryId": "cat-04",
+      "slug": "regulatory-reporting-support",
+      "name": "Regulatory Reporting Support",
+      "description": "",
+      "order": 10,
+      "active": true
+    },
+    {
+      "id": "cat-05-sub-01",
+      "categoryId": "cat-05",
+      "slug": "bookkeeping",
+      "name": "Bookkeeping",
+      "description": "",
+      "order": 1,
+      "active": true
+    },
+    {
+      "id": "cat-05-sub-02",
+      "categoryId": "cat-05",
+      "slug": "accounting-firms",
+      "name": "Accounting Firms",
+      "description": "",
+      "order": 2,
+      "active": true
+    },
+    {
+      "id": "cat-05-sub-03",
+      "categoryId": "cat-05",
+      "slug": "tax-preparation-planning",
+      "name": "Tax Preparation & Planning",
+      "description": "",
+      "order": 3,
+      "active": true
+    },
+    {
+      "id": "cat-05-sub-04",
+      "categoryId": "cat-05",
+      "slug": "corporate-tax-consulting",
+      "name": "Corporate Tax Consulting",
+      "description": "",
+      "order": 4,
+      "active": true
+    },
+    {
+      "id": "cat-05-sub-05",
+      "categoryId": "cat-05",
+      "slug": "audit-assurance",
+      "name": "Audit & Assurance",
+      "description": "",
+      "order": 5,
+      "active": true
+    },
+    {
+      "id": "cat-05-sub-06",
+      "categoryId": "cat-05",
+      "slug": "financial-statements",
+      "name": "Financial Statements",
+      "description": "",
+      "order": 6,
+      "active": true
+    },
+    {
+      "id": "cat-05-sub-07",
+      "categoryId": "cat-05",
+      "slug": "management-accounting",
+      "name": "Management Accounting",
+      "description": "",
+      "order": 7,
+      "active": true
+    },
+    {
+      "id": "cat-05-sub-08",
+      "categoryId": "cat-05",
+      "slug": "payroll-accounting",
+      "name": "Payroll Accounting",
+      "description": "",
+      "order": 8,
+      "active": true
+    },
+    {
+      "id": "cat-05-sub-09",
+      "categoryId": "cat-05",
+      "slug": "indirect-taxation",
+      "name": "Indirect Taxation",
+      "description": "",
+      "order": 9,
+      "active": true
+    },
+    {
+      "id": "cat-05-sub-10",
+      "categoryId": "cat-05",
+      "slug": "accounting-system-implementation",
+      "name": "Accounting System Implementation",
+      "description": "",
+      "order": 10,
+      "active": true
+    },
+    {
+      "id": "cat-06-sub-01",
+      "categoryId": "cat-06",
+      "slug": "virtual-cfo-services",
+      "name": "Virtual CFO Services",
+      "description": "",
+      "order": 1,
+      "active": true
+    },
+    {
+      "id": "cat-06-sub-02",
+      "categoryId": "cat-06",
+      "slug": "corporate-financial-planning",
+      "name": "Corporate Financial Planning",
+      "description": "",
+      "order": 2,
+      "active": true
+    },
+    {
+      "id": "cat-06-sub-03",
+      "categoryId": "cat-06",
+      "slug": "financial-modeling",
+      "name": "Financial Modeling",
+      "description": "",
+      "order": 3,
+      "active": true
+    },
+    {
+      "id": "cat-06-sub-04",
+      "categoryId": "cat-06",
+      "slug": "cash-flow-planning",
+      "name": "Cash-Flow Planning",
+      "description": "",
+      "order": 4,
+      "active": true
+    },
+    {
+      "id": "cat-06-sub-05",
+      "categoryId": "cat-06",
+      "slug": "working-capital-consulting",
+      "name": "Working-Capital Consulting",
+      "description": "",
+      "order": 5,
+      "active": true
+    },
+    {
+      "id": "cat-06-sub-06",
+      "categoryId": "cat-06",
+      "slug": "business-valuation",
+      "name": "Business Valuation",
+      "description": "",
+      "order": 6,
+      "active": true
+    },
+    {
+      "id": "cat-06-sub-07",
+      "categoryId": "cat-06",
+      "slug": "financial-due-diligence",
+      "name": "Financial Due Diligence",
+      "description": "",
+      "order": 7,
+      "active": true
+    },
+    {
+      "id": "cat-06-sub-08",
+      "categoryId": "cat-06",
+      "slug": "corporate-fundraising-advisory",
+      "name": "Corporate Fundraising Advisory",
+      "description": "",
+      "order": 8,
+      "active": true
+    },
+    {
+      "id": "cat-06-sub-09",
+      "categoryId": "cat-06",
+      "slug": "capital-structure-consulting",
+      "name": "Capital Structure Consulting",
+      "description": "",
+      "order": 9,
+      "active": true
+    },
+    {
+      "id": "cat-06-sub-10",
+      "categoryId": "cat-06",
+      "slug": "financial-reporting",
+      "name": "Financial Reporting",
+      "description": "",
+      "order": 10,
+      "active": true
+    },
+    {
+      "id": "cat-07-sub-01",
+      "categoryId": "cat-07",
+      "slug": "wealth-management",
+      "name": "Wealth Management",
+      "description": "",
+      "order": 1,
+      "active": true
+    },
+    {
+      "id": "cat-07-sub-02",
+      "categoryId": "cat-07",
+      "slug": "investment-advisory",
+      "name": "Investment Advisory",
+      "description": "",
+      "order": 2,
+      "active": true
+    },
+    {
+      "id": "cat-07-sub-03",
+      "categoryId": "cat-07",
+      "slug": "portfolio-management",
+      "name": "Portfolio Management",
+      "description": "",
+      "order": 3,
+      "active": true
+    },
+    {
+      "id": "cat-07-sub-04",
+      "categoryId": "cat-07",
+      "slug": "retirement-long-term-financial-planning",
+      "name": "Retirement & Long-Term Financial Planning",
+      "description": "",
+      "order": 4,
+      "active": true
+    },
+    {
+      "id": "cat-07-sub-05",
+      "categoryId": "cat-07",
+      "slug": "family-office-services",
+      "name": "Family Office Services",
+      "description": "",
+      "order": 5,
+      "active": true
+    },
+    {
+      "id": "cat-07-sub-06",
+      "categoryId": "cat-07",
+      "slug": "estate-planning",
+      "name": "Estate Planning",
+      "description": "",
+      "order": 6,
+      "active": true
+    },
+    {
+      "id": "cat-07-sub-07",
+      "categoryId": "cat-07",
+      "slug": "investment-research",
+      "name": "Investment Research",
+      "description": "",
+      "order": 7,
+      "active": true
+    },
+    {
+      "id": "cat-07-sub-08",
+      "categoryId": "cat-07",
+      "slug": "alternative-investment-advisory",
+      "name": "Alternative Investment Advisory",
+      "description": "",
+      "order": 8,
+      "active": true
+    },
+    {
+      "id": "cat-07-sub-09",
+      "categoryId": "cat-07",
+      "slug": "risk-assessment",
+      "name": "Risk Assessment",
+      "description": "",
+      "order": 9,
+      "active": true
+    },
+    {
+      "id": "cat-07-sub-10",
+      "categoryId": "cat-07",
+      "slug": "financial-planning-services",
+      "name": "Financial Planning Services",
+      "description": "",
+      "order": 10,
+      "active": true
+    },
+    {
+      "id": "cat-08-sub-01",
+      "categoryId": "cat-08",
+      "slug": "corporate-banking-contacts",
+      "name": "Corporate Banking Contacts",
+      "description": "",
+      "order": 1,
+      "active": true
+    },
+    {
+      "id": "cat-08-sub-02",
+      "categoryId": "cat-08",
+      "slug": "business-lending-providers",
+      "name": "Business Lending Providers",
+      "description": "",
+      "order": 2,
+      "active": true
+    },
+    {
+      "id": "cat-08-sub-03",
+      "categoryId": "cat-08",
+      "slug": "working-capital-finance",
+      "name": "Working-Capital Finance",
+      "description": "",
+      "order": 3,
+      "active": true
+    },
+    {
+      "id": "cat-08-sub-04",
+      "categoryId": "cat-08",
+      "slug": "equipment-financing",
+      "name": "Equipment Financing",
+      "description": "",
+      "order": 4,
+      "active": true
+    },
+    {
+      "id": "cat-08-sub-05",
+      "categoryId": "cat-08",
+      "slug": "invoice-financing",
+      "name": "Invoice Financing",
+      "description": "",
+      "order": 5,
+      "active": true
+    },
+    {
+      "id": "cat-08-sub-06",
+      "categoryId": "cat-08",
+      "slug": "trade-finance",
+      "name": "Trade Finance",
+      "description": "",
+      "order": 6,
+      "active": true
+    },
+    {
+      "id": "cat-08-sub-07",
+      "categoryId": "cat-08",
+      "slug": "credit-assessment-services",
+      "name": "Credit Assessment Services",
+      "description": "",
+      "order": 7,
+      "active": true
+    },
+    {
+      "id": "cat-08-sub-08",
+      "categoryId": "cat-08",
+      "slug": "loan-facilitation-specialists",
+      "name": "Loan Facilitation Specialists",
+      "description": "",
+      "order": 8,
+      "active": true
+    },
+    {
+      "id": "cat-08-sub-09",
+      "categoryId": "cat-08",
+      "slug": "credit-management-consulting",
+      "name": "Credit Management Consulting",
+      "description": "",
+      "order": 9,
+      "active": true
+    },
+    {
+      "id": "cat-08-sub-10",
+      "categoryId": "cat-08",
+      "slug": "corporate-treasury-advisory",
+      "name": "Corporate Treasury Advisory",
+      "description": "",
+      "order": 10,
+      "active": true
+    },
+    {
+      "id": "cat-09-sub-01",
+      "categoryId": "cat-09",
+      "slug": "commercial-insurance-brokers",
+      "name": "Commercial Insurance Brokers",
+      "description": "",
+      "order": 1,
+      "active": true
+    },
+    {
+      "id": "cat-09-sub-02",
+      "categoryId": "cat-09",
+      "slug": "business-risk-insurance",
+      "name": "Business Risk Insurance",
+      "description": "",
+      "order": 2,
+      "active": true
+    },
+    {
+      "id": "cat-09-sub-03",
+      "categoryId": "cat-09",
+      "slug": "property-asset-insurance",
+      "name": "Property & Asset Insurance",
+      "description": "",
+      "order": 3,
+      "active": true
+    },
+    {
+      "id": "cat-09-sub-04",
+      "categoryId": "cat-09",
+      "slug": "liability-insurance",
+      "name": "Liability Insurance",
+      "description": "",
+      "order": 4,
+      "active": true
+    },
+    {
+      "id": "cat-09-sub-05",
+      "categoryId": "cat-09",
+      "slug": "employee-benefits-consultants",
+      "name": "Employee Benefits Consultants",
+      "description": "",
+      "order": 5,
+      "active": true
+    },
+    {
+      "id": "cat-09-sub-06",
+      "categoryId": "cat-09",
+      "slug": "group-health-benefits",
+      "name": "Group Health Benefits",
+      "description": "",
+      "order": 6,
+      "active": true
+    },
+    {
+      "id": "cat-09-sub-07",
+      "categoryId": "cat-09",
+      "slug": "insurance-risk-assessment",
+      "name": "Insurance Risk Assessment",
+      "description": "",
+      "order": 7,
+      "active": true
+    },
+    {
+      "id": "cat-09-sub-08",
+      "categoryId": "cat-09",
+      "slug": "employee-benefit-administration",
+      "name": "Employee Benefit Administration",
+      "description": "",
+      "order": 8,
+      "active": true
+    },
+    {
+      "id": "cat-09-sub-09",
+      "categoryId": "cat-09",
+      "slug": "claims-advisory",
+      "name": "Claims Advisory",
+      "description": "",
+      "order": 9,
+      "active": true
+    },
+    {
+      "id": "cat-09-sub-10",
+      "categoryId": "cat-09",
+      "slug": "insurance-technology-providers",
+      "name": "Insurance Technology Providers",
+      "description": "",
+      "order": 10,
+      "active": true
+    },
+    {
+      "id": "cat-10-sub-01",
+      "categoryId": "cat-10",
+      "slug": "startup-fundraising-advisors",
+      "name": "Startup Fundraising Advisors",
+      "description": "",
+      "order": 1,
+      "active": true
+    },
+    {
+      "id": "cat-10-sub-02",
+      "categoryId": "cat-10",
+      "slug": "angel-investor-networks",
+      "name": "Angel Investor Networks",
+      "description": "",
+      "order": 2,
+      "active": true
+    },
+    {
+      "id": "cat-10-sub-03",
+      "categoryId": "cat-10",
+      "slug": "venture-capital-introductions",
+      "name": "Venture Capital Introductions",
+      "description": "",
+      "order": 3,
+      "active": true
+    },
+    {
+      "id": "cat-10-sub-04",
+      "categoryId": "cat-10",
+      "slug": "private-equity-connections",
+      "name": "Private Equity Connections",
+      "description": "",
+      "order": 4,
+      "active": true
+    },
+    {
+      "id": "cat-10-sub-05",
+      "categoryId": "cat-10",
+      "slug": "debt-fundraising-advisory",
+      "name": "Debt Fundraising Advisory",
+      "description": "",
+      "order": 5,
+      "active": true
+    },
+    {
+      "id": "cat-10-sub-06",
+      "categoryId": "cat-10",
+      "slug": "investor-relations",
+      "name": "Investor Relations",
+      "description": "",
+      "order": 6,
+      "active": true
+    },
+    {
+      "id": "cat-10-sub-07",
+      "categoryId": "cat-10",
+      "slug": "pitch-deck-consultants",
+      "name": "Pitch Deck Consultants",
+      "description": "",
+      "order": 7,
+      "active": true
+    },
+    {
+      "id": "cat-10-sub-08",
+      "categoryId": "cat-10",
+      "slug": "financial-due-diligence",
+      "name": "Financial Due Diligence",
+      "description": "",
+      "order": 8,
+      "active": true
+    },
+    {
+      "id": "cat-10-sub-09",
+      "categoryId": "cat-10",
+      "slug": "business-valuation",
+      "name": "Business Valuation",
+      "description": "",
+      "order": 9,
+      "active": true
+    },
+    {
+      "id": "cat-10-sub-10",
+      "categoryId": "cat-10",
+      "slug": "strategic-investment-alliances",
+      "name": "Strategic Investment Alliances",
+      "description": "",
+      "order": 10,
+      "active": true
+    },
+    {
+      "id": "cat-11-sub-01",
+      "categoryId": "cat-11",
+      "slug": "search-engine-optimization",
+      "name": "Search Engine Optimization",
+      "description": "",
+      "order": 1,
+      "active": true
+    },
+    {
+      "id": "cat-11-sub-02",
+      "categoryId": "cat-11",
+      "slug": "search-engine-marketing",
+      "name": "Search Engine Marketing",
+      "description": "",
+      "order": 2,
+      "active": true
+    },
+    {
+      "id": "cat-11-sub-03",
+      "categoryId": "cat-11",
+      "slug": "paid-search-advertising",
+      "name": "Paid Search Advertising",
+      "description": "",
+      "order": 3,
+      "active": true
+    },
+    {
+      "id": "cat-11-sub-04",
+      "categoryId": "cat-11",
+      "slug": "paid-social-campaigns",
+      "name": "Paid Social Campaigns",
+      "description": "",
+      "order": 4,
+      "active": true
+    },
+    {
+      "id": "cat-11-sub-05",
+      "categoryId": "cat-11",
+      "slug": "performance-marketing",
+      "name": "Performance Marketing",
+      "description": "",
+      "order": 5,
+      "active": true
+    },
+    {
+      "id": "cat-11-sub-06",
+      "categoryId": "cat-11",
+      "slug": "conversion-rate-optimization",
+      "name": "Conversion Rate Optimization",
+      "description": "",
+      "order": 6,
+      "active": true
+    },
+    {
+      "id": "cat-11-sub-07",
+      "categoryId": "cat-11",
+      "slug": "marketing-analytics",
+      "name": "Marketing Analytics",
+      "description": "",
+      "order": 7,
+      "active": true
+    },
+    {
+      "id": "cat-11-sub-08",
+      "categoryId": "cat-11",
+      "slug": "retargeting-campaigns",
+      "name": "Retargeting Campaigns",
+      "description": "",
+      "order": 8,
+      "active": true
+    },
+    {
+      "id": "cat-11-sub-09",
+      "categoryId": "cat-11",
+      "slug": "lead-generation",
+      "name": "Lead Generation",
+      "description": "",
+      "order": 9,
+      "active": true
+    },
+    {
+      "id": "cat-11-sub-10",
+      "categoryId": "cat-11",
+      "slug": "marketing-attribution",
+      "name": "Marketing Attribution",
+      "description": "",
+      "order": 10,
+      "active": true
+    },
+    {
+      "id": "cat-12-sub-01",
+      "categoryId": "cat-12",
+      "slug": "social-media-management",
+      "name": "Social Media Management",
+      "description": "",
+      "order": 1,
+      "active": true
+    },
+    {
+      "id": "cat-12-sub-02",
+      "categoryId": "cat-12",
+      "slug": "content-strategy",
+      "name": "Content Strategy",
+      "description": "",
+      "order": 2,
+      "active": true
+    },
+    {
+      "id": "cat-12-sub-03",
+      "categoryId": "cat-12",
+      "slug": "content-writing",
+      "name": "Content Writing",
+      "description": "",
+      "order": 3,
+      "active": true
+    },
+    {
+      "id": "cat-12-sub-04",
+      "categoryId": "cat-12",
+      "slug": "email-marketing",
+      "name": "Email Marketing",
+      "description": "",
+      "order": 4,
+      "active": true
+    },
+    {
+      "id": "cat-12-sub-05",
+      "categoryId": "cat-12",
+      "slug": "newsletter-management",
+      "name": "Newsletter Management",
+      "description": "",
+      "order": 5,
+      "active": true
+    },
+    {
+      "id": "cat-12-sub-06",
+      "categoryId": "cat-12",
+      "slug": "influencer-campaigns",
+      "name": "Influencer Campaigns",
+      "description": "",
+      "order": 6,
+      "active": true
+    },
+    {
+      "id": "cat-12-sub-07",
+      "categoryId": "cat-12",
+      "slug": "affiliate-marketing",
+      "name": "Affiliate Marketing",
+      "description": "",
+      "order": 7,
+      "active": true
+    },
+    {
+      "id": "cat-12-sub-08",
+      "categoryId": "cat-12",
+      "slug": "online-community-management",
+      "name": "Online Community Management",
+      "description": "",
+      "order": 8,
+      "active": true
+    },
+    {
+      "id": "cat-12-sub-09",
+      "categoryId": "cat-12",
+      "slug": "marketing-automation",
+      "name": "Marketing Automation",
+      "description": "",
+      "order": 9,
+      "active": true
+    },
+    {
+      "id": "cat-12-sub-10",
+      "categoryId": "cat-12",
+      "slug": "content-distribution",
+      "name": "Content Distribution",
+      "description": "",
+      "order": 10,
+      "active": true
+    },
+    {
+      "id": "cat-13-sub-01",
+      "categoryId": "cat-13",
+      "slug": "brand-identity",
+      "name": "Brand Identity",
+      "description": "",
+      "order": 1,
+      "active": true
+    },
+    {
+      "id": "cat-13-sub-02",
+      "categoryId": "cat-13",
+      "slug": "logo-graphic-design",
+      "name": "Logo & Graphic Design",
+      "description": "",
+      "order": 2,
+      "active": true
+    },
+    {
+      "id": "cat-13-sub-03",
+      "categoryId": "cat-13",
+      "slug": "ui-ux-design",
+      "name": "UI/UX Design",
+      "description": "",
+      "order": 3,
+      "active": true
+    },
+    {
+      "id": "cat-13-sub-04",
+      "categoryId": "cat-13",
+      "slug": "web-design",
+      "name": "Web Design",
+      "description": "",
+      "order": 4,
+      "active": true
+    },
+    {
+      "id": "cat-13-sub-05",
+      "categoryId": "cat-13",
+      "slug": "corporate-presentations",
+      "name": "Corporate Presentations",
+      "description": "",
+      "order": 5,
+      "active": true
+    },
+    {
+      "id": "cat-13-sub-06",
+      "categoryId": "cat-13",
+      "slug": "packaging-design",
+      "name": "Packaging Design",
+      "description": "",
+      "order": 6,
+      "active": true
+    },
+    {
+      "id": "cat-13-sub-07",
+      "categoryId": "cat-13",
+      "slug": "advertising-creatives",
+      "name": "Advertising Creatives",
+      "description": "",
+      "order": 7,
+      "active": true
+    },
+    {
+      "id": "cat-13-sub-08",
+      "categoryId": "cat-13",
+      "slug": "video-production",
+      "name": "Video Production",
+      "description": "",
+      "order": 8,
+      "active": true
+    },
+    {
+      "id": "cat-13-sub-09",
+      "categoryId": "cat-13",
+      "slug": "photography",
+      "name": "Photography",
+      "description": "",
+      "order": 9,
+      "active": true
+    },
+    {
+      "id": "cat-13-sub-10",
+      "categoryId": "cat-13",
+      "slug": "creative-direction",
+      "name": "Creative Direction",
+      "description": "",
+      "order": 10,
+      "active": true
+    },
+    {
+      "id": "cat-14-sub-01",
+      "categoryId": "cat-14",
+      "slug": "public-relations-agencies",
+      "name": "Public Relations Agencies",
+      "description": "",
+      "order": 1,
+      "active": true
+    },
+    {
+      "id": "cat-14-sub-02",
+      "categoryId": "cat-14",
+      "slug": "corporate-communications",
+      "name": "Corporate Communications",
+      "description": "",
+      "order": 2,
+      "active": true
+    },
+    {
+      "id": "cat-14-sub-03",
+      "categoryId": "cat-14",
+      "slug": "media-relations",
+      "name": "Media Relations",
+      "description": "",
+      "order": 3,
+      "active": true
+    },
+    {
+      "id": "cat-14-sub-04",
+      "categoryId": "cat-14",
+      "slug": "press-releases",
+      "name": "Press Releases",
+      "description": "",
+      "order": 4,
+      "active": true
+    },
+    {
+      "id": "cat-14-sub-05",
+      "categoryId": "cat-14",
+      "slug": "reputation-management",
+      "name": "Reputation Management",
+      "description": "",
+      "order": 5,
+      "active": true
+    },
+    {
+      "id": "cat-14-sub-06",
+      "categoryId": "cat-14",
+      "slug": "crisis-communications",
+      "name": "Crisis Communications",
+      "description": "",
+      "order": 6,
+      "active": true
+    },
+    {
+      "id": "cat-14-sub-07",
+      "categoryId": "cat-14",
+      "slug": "corporate-storytelling",
+      "name": "Corporate Storytelling",
+      "description": "",
+      "order": 7,
+      "active": true
+    },
+    {
+      "id": "cat-14-sub-08",
+      "categoryId": "cat-14",
+      "slug": "media-buying",
+      "name": "Media Buying",
+      "description": "",
+      "order": 8,
+      "active": true
+    },
+    {
+      "id": "cat-14-sub-09",
+      "categoryId": "cat-14",
+      "slug": "podcast-production",
+      "name": "Podcast Production",
+      "description": "",
+      "order": 9,
+      "active": true
+    },
+    {
+      "id": "cat-14-sub-10",
+      "categoryId": "cat-14",
+      "slug": "brand-publicity",
+      "name": "Brand Publicity",
+      "description": "",
+      "order": 10,
+      "active": true
+    },
+    {
+      "id": "cat-15-sub-01",
+      "categoryId": "cat-15",
+      "slug": "b2b-lead-generation",
+      "name": "B2B Lead Generation",
+      "description": "",
+      "order": 1,
+      "active": true
+    },
+    {
+      "id": "cat-15-sub-02",
+      "categoryId": "cat-15",
+      "slug": "sales-outsourcing",
+      "name": "Sales Outsourcing",
+      "description": "",
+      "order": 2,
+      "active": true
+    },
+    {
+      "id": "cat-15-sub-03",
+      "categoryId": "cat-15",
+      "slug": "appointment-setting",
+      "name": "Appointment Setting",
+      "description": "",
+      "order": 3,
+      "active": true
+    },
+    {
+      "id": "cat-15-sub-04",
+      "categoryId": "cat-15",
+      "slug": "sales-strategy",
+      "name": "Sales Strategy",
+      "description": "",
+      "order": 4,
+      "active": true
+    },
+    {
+      "id": "cat-15-sub-05",
+      "categoryId": "cat-15",
+      "slug": "sales-enablement",
+      "name": "Sales Enablement",
+      "description": "",
+      "order": 5,
+      "active": true
+    },
+    {
+      "id": "cat-15-sub-06",
+      "categoryId": "cat-15",
+      "slug": "channel-development",
+      "name": "Channel Development",
+      "description": "",
+      "order": 6,
+      "active": true
+    },
+    {
+      "id": "cat-15-sub-07",
+      "categoryId": "cat-15",
+      "slug": "distributor-discovery",
+      "name": "Distributor Discovery",
+      "description": "",
+      "order": 7,
+      "active": true
+    },
+    {
+      "id": "cat-15-sub-08",
+      "categoryId": "cat-15",
+      "slug": "channel-recruitment",
+      "name": "Channel Recruitment",
+      "description": "",
+      "order": 8,
+      "active": true
+    },
+    {
+      "id": "cat-15-sub-09",
+      "categoryId": "cat-15",
+      "slug": "crm-implementation",
+      "name": "CRM Implementation",
+      "description": "",
+      "order": 9,
+      "active": true
+    },
+    {
+      "id": "cat-15-sub-10",
+      "categoryId": "cat-15",
+      "slug": "international-business-development",
+      "name": "International Business Development",
+      "description": "",
+      "order": 10,
+      "active": true
+    },
+    {
+      "id": "cat-16-sub-01",
+      "categoryId": "cat-16",
+      "slug": "customer-support-outsourcing",
+      "name": "Customer Support Outsourcing",
+      "description": "",
+      "order": 1,
+      "active": true
+    },
+    {
+      "id": "cat-16-sub-02",
+      "categoryId": "cat-16",
+      "slug": "customer-success",
+      "name": "Customer Success",
+      "description": "",
+      "order": 2,
+      "active": true
+    },
+    {
+      "id": "cat-16-sub-03",
+      "categoryId": "cat-16",
+      "slug": "technical-support",
+      "name": "Technical Support",
+      "description": "",
+      "order": 3,
+      "active": true
+    },
+    {
+      "id": "cat-16-sub-04",
+      "categoryId": "cat-16",
+      "slug": "helpdesk-operations",
+      "name": "Helpdesk Operations",
+      "description": "",
+      "order": 4,
+      "active": true
+    },
+    {
+      "id": "cat-16-sub-05",
+      "categoryId": "cat-16",
+      "slug": "contact-centres",
+      "name": "Contact Centres",
+      "description": "",
+      "order": 5,
+      "active": true
+    },
+    {
+      "id": "cat-16-sub-06",
+      "categoryId": "cat-16",
+      "slug": "call-centres",
+      "name": "Call Centres",
+      "description": "",
+      "order": 6,
+      "active": true
+    },
+    {
+      "id": "cat-16-sub-07",
+      "categoryId": "cat-16",
+      "slug": "customer-experience-consulting",
+      "name": "Customer Experience Consulting",
+      "description": "",
+      "order": 7,
+      "active": true
+    },
+    {
+      "id": "cat-16-sub-08",
+      "categoryId": "cat-16",
+      "slug": "crm-management",
+      "name": "CRM Management",
+      "description": "",
+      "order": 8,
+      "active": true
+    },
+    {
+      "id": "cat-16-sub-09",
+      "categoryId": "cat-16",
+      "slug": "customer-retention",
+      "name": "Customer Retention",
+      "description": "",
+      "order": 9,
+      "active": true
+    },
+    {
+      "id": "cat-16-sub-10",
+      "categoryId": "cat-16",
+      "slug": "customer-feedback-programs",
+      "name": "Customer Feedback Programs",
+      "description": "",
+      "order": 10,
+      "active": true
+    },
+    {
+      "id": "cat-17-sub-01",
+      "categoryId": "cat-17",
+      "slug": "business-process-outsourcing",
+      "name": "Business Process Outsourcing",
+      "description": "",
+      "order": 1,
+      "active": true
+    },
+    {
+      "id": "cat-17-sub-02",
+      "categoryId": "cat-17",
+      "slug": "back-office-support",
+      "name": "Back-Office Support",
+      "description": "",
+      "order": 2,
+      "active": true
+    },
+    {
+      "id": "cat-17-sub-03",
+      "categoryId": "cat-17",
+      "slug": "data-entry-processing",
+      "name": "Data Entry & Processing",
+      "description": "",
+      "order": 3,
+      "active": true
+    },
+    {
+      "id": "cat-17-sub-04",
+      "categoryId": "cat-17",
+      "slug": "document-management",
+      "name": "Document Management",
+      "description": "",
+      "order": 4,
+      "active": true
+    },
+    {
+      "id": "cat-17-sub-05",
+      "categoryId": "cat-17",
+      "slug": "virtual-assistants",
+      "name": "Virtual Assistants",
+      "description": "",
+      "order": 5,
+      "active": true
+    },
+    {
+      "id": "cat-17-sub-06",
+      "categoryId": "cat-17",
+      "slug": "administrative-support",
+      "name": "Administrative Support",
+      "description": "",
+      "order": 6,
+      "active": true
+    },
+    {
+      "id": "cat-17-sub-07",
+      "categoryId": "cat-17",
+      "slug": "order-processing",
+      "name": "Order Processing",
+      "description": "",
+      "order": 7,
+      "active": true
+    },
+    {
+      "id": "cat-17-sub-08",
+      "categoryId": "cat-17",
+      "slug": "claims-processing",
+      "name": "Claims Processing",
+      "description": "",
+      "order": 8,
+      "active": true
+    },
+    {
+      "id": "cat-17-sub-09",
+      "categoryId": "cat-17",
+      "slug": "records-management",
+      "name": "Records Management",
+      "description": "",
+      "order": 9,
+      "active": true
+    },
+    {
+      "id": "cat-17-sub-10",
+      "categoryId": "cat-17",
+      "slug": "workflow-support",
+      "name": "Workflow Support",
+      "description": "",
+      "order": 10,
+      "active": true
+    },
+    {
+      "id": "cat-18-sub-01",
+      "categoryId": "cat-18",
+      "slug": "recruitment-agencies",
+      "name": "Recruitment Agencies",
+      "description": "",
+      "order": 1,
+      "active": true
+    },
+    {
+      "id": "cat-18-sub-02",
+      "categoryId": "cat-18",
+      "slug": "executive-search",
+      "name": "Executive Search",
+      "description": "",
+      "order": 2,
+      "active": true
+    },
+    {
+      "id": "cat-18-sub-03",
+      "categoryId": "cat-18",
+      "slug": "talent-acquisition",
+      "name": "Talent Acquisition",
+      "description": "",
+      "order": 3,
+      "active": true
+    },
+    {
+      "id": "cat-18-sub-04",
+      "categoryId": "cat-18",
+      "slug": "hr-consultancy",
+      "name": "HR Consultancy",
+      "description": "",
+      "order": 4,
+      "active": true
+    },
+    {
+      "id": "cat-18-sub-05",
+      "categoryId": "cat-18",
+      "slug": "payroll-outsourcing",
+      "name": "Payroll Outsourcing",
+      "description": "",
+      "order": 5,
+      "active": true
+    },
+    {
+      "id": "cat-18-sub-06",
+      "categoryId": "cat-18",
+      "slug": "employee-onboarding",
+      "name": "Employee Onboarding",
+      "description": "",
+      "order": 6,
+      "active": true
+    },
+    {
+      "id": "cat-18-sub-07",
+      "categoryId": "cat-18",
+      "slug": "workforce-planning",
+      "name": "Workforce Planning",
+      "description": "",
+      "order": 7,
+      "active": true
+    },
+    {
+      "id": "cat-18-sub-08",
+      "categoryId": "cat-18",
+      "slug": "employee-engagement",
+      "name": "Employee Engagement",
+      "description": "",
+      "order": 8,
+      "active": true
+    },
+    {
+      "id": "cat-18-sub-09",
+      "categoryId": "cat-18",
+      "slug": "background-verification",
+      "name": "Background Verification",
+      "description": "",
+      "order": 9,
+      "active": true
+    },
+    {
+      "id": "cat-18-sub-10",
+      "categoryId": "cat-18",
+      "slug": "employer-branding",
+      "name": "Employer Branding",
+      "description": "",
+      "order": 10,
+      "active": true
+    },
+    {
+      "id": "cat-19-sub-01",
+      "categoryId": "cat-19",
+      "slug": "corporate-training",
+      "name": "Corporate Training",
+      "description": "",
+      "order": 1,
+      "active": true
+    },
+    {
+      "id": "cat-19-sub-02",
+      "categoryId": "cat-19",
+      "slug": "leadership-development",
+      "name": "Leadership Development",
+      "description": "",
+      "order": 2,
+      "active": true
+    },
+    {
+      "id": "cat-19-sub-03",
+      "categoryId": "cat-19",
+      "slug": "executive-coaching",
+      "name": "Executive Coaching",
+      "description": "",
+      "order": 3,
+      "active": true
+    },
+    {
+      "id": "cat-19-sub-04",
+      "categoryId": "cat-19",
+      "slug": "sales-training",
+      "name": "Sales Training",
+      "description": "",
+      "order": 4,
+      "active": true
+    },
+    {
+      "id": "cat-19-sub-05",
+      "categoryId": "cat-19",
+      "slug": "technical-training",
+      "name": "Technical Training",
+      "description": "",
+      "order": 5,
+      "active": true
+    },
+    {
+      "id": "cat-19-sub-06",
+      "categoryId": "cat-19",
+      "slug": "compliance-training",
+      "name": "Compliance Training",
+      "description": "",
+      "order": 6,
+      "active": true
+    },
+    {
+      "id": "cat-19-sub-07",
+      "categoryId": "cat-19",
+      "slug": "learning-management-systems",
+      "name": "Learning Management Systems",
+      "description": "",
+      "order": 7,
+      "active": true
+    },
+    {
+      "id": "cat-19-sub-08",
+      "categoryId": "cat-19",
+      "slug": "employee-development",
+      "name": "Employee Development",
+      "description": "",
+      "order": 8,
+      "active": true
+    },
+    {
+      "id": "cat-19-sub-09",
+      "categoryId": "cat-19",
+      "slug": "professional-certification-programs",
+      "name": "Professional Certification Programs",
+      "description": "",
+      "order": 9,
+      "active": true
+    },
+    {
+      "id": "cat-19-sub-10",
+      "categoryId": "cat-19",
+      "slug": "corporate-learning-content",
+      "name": "Corporate Learning Content",
+      "description": "",
+      "order": 10,
+      "active": true
+    },
+    {
+      "id": "cat-20-sub-01",
+      "categoryId": "cat-20",
+      "slug": "web-application-development",
+      "name": "Web Application Development",
+      "description": "",
+      "order": 1,
+      "active": true
+    },
+    {
+      "id": "cat-20-sub-02",
+      "categoryId": "cat-20",
+      "slug": "mobile-application-development",
+      "name": "Mobile Application Development",
+      "description": "",
+      "order": 2,
+      "active": true
+    },
+    {
+      "id": "cat-20-sub-03",
+      "categoryId": "cat-20",
+      "slug": "custom-software",
+      "name": "Custom Software",
+      "description": "",
+      "order": 3,
+      "active": true
+    },
+    {
+      "id": "cat-20-sub-04",
+      "categoryId": "cat-20",
+      "slug": "saas-product-development",
+      "name": "SaaS Product Development",
+      "description": "",
+      "order": 4,
+      "active": true
+    },
+    {
+      "id": "cat-20-sub-05",
+      "categoryId": "cat-20",
+      "slug": "api-development",
+      "name": "API Development",
+      "description": "",
+      "order": 5,
+      "active": true
+    },
+    {
+      "id": "cat-20-sub-06",
+      "categoryId": "cat-20",
+      "slug": "e-commerce-development",
+      "name": "E-Commerce Development",
+      "description": "",
+      "order": 6,
+      "active": true
+    },
+    {
+      "id": "cat-20-sub-07",
+      "categoryId": "cat-20",
+      "slug": "legacy-software-modernization",
+      "name": "Legacy Software Modernization",
+      "description": "",
+      "order": 7,
+      "active": true
+    },
+    {
+      "id": "cat-20-sub-08",
+      "categoryId": "cat-20",
+      "slug": "product-engineering",
+      "name": "Product Engineering",
+      "description": "",
+      "order": 8,
+      "active": true
+    },
+    {
+      "id": "cat-20-sub-09",
+      "categoryId": "cat-20",
+      "slug": "quality-assurance",
+      "name": "Quality Assurance",
+      "description": "",
+      "order": 9,
+      "active": true
+    },
+    {
+      "id": "cat-20-sub-10",
+      "categoryId": "cat-20",
+      "slug": "software-maintenance",
+      "name": "Software Maintenance",
+      "description": "",
+      "order": 10,
+      "active": true
+    },
+    {
+      "id": "cat-21-sub-01",
+      "categoryId": "cat-21",
+      "slug": "ai-implementation",
+      "name": "AI Implementation",
+      "description": "",
+      "order": 1,
+      "active": true
+    },
+    {
+      "id": "cat-21-sub-02",
+      "categoryId": "cat-21",
+      "slug": "ai-integration",
+      "name": "AI Integration",
+      "description": "",
+      "order": 2,
+      "active": true
+    },
+    {
+      "id": "cat-21-sub-03",
+      "categoryId": "cat-21",
+      "slug": "business-workflow-automation",
+      "name": "Business Workflow Automation",
+      "description": "",
+      "order": 3,
+      "active": true
+    },
+    {
+      "id": "cat-21-sub-04",
+      "categoryId": "cat-21",
+      "slug": "ai-powered-customer-support",
+      "name": "AI-Powered Customer Support",
+      "description": "",
+      "order": 4,
+      "active": true
+    },
+    {
+      "id": "cat-21-sub-05",
+      "categoryId": "cat-21",
+      "slug": "business-process-automation",
+      "name": "Business Process Automation",
+      "description": "",
+      "order": 5,
+      "active": true
+    },
+    {
+      "id": "cat-21-sub-06",
+      "categoryId": "cat-21",
+      "slug": "machine-learning-development",
+      "name": "Machine Learning Development",
+      "description": "",
+      "order": 6,
+      "active": true
+    },
+    {
+      "id": "cat-21-sub-07",
+      "categoryId": "cat-21",
+      "slug": "intelligent-document-processing",
+      "name": "Intelligent Document Processing",
+      "description": "",
+      "order": 7,
+      "active": true
+    },
+    {
+      "id": "cat-21-sub-08",
+      "categoryId": "cat-21",
+      "slug": "ai-consulting",
+      "name": "AI Consulting",
+      "description": "",
+      "order": 8,
+      "active": true
+    },
+    {
+      "id": "cat-21-sub-09",
+      "categoryId": "cat-21",
+      "slug": "process-automation",
+      "name": "Process Automation",
+      "description": "",
+      "order": 9,
+      "active": true
+    },
+    {
+      "id": "cat-21-sub-10",
+      "categoryId": "cat-21",
+      "slug": "ai-governance-support",
+      "name": "AI Governance Support",
+      "description": "",
+      "order": 10,
+      "active": true
+    },
+    {
+      "id": "cat-22-sub-01",
+      "categoryId": "cat-22",
+      "slug": "managed-it-services",
+      "name": "Managed IT Services",
+      "description": "",
+      "order": 1,
+      "active": true
+    },
+    {
+      "id": "cat-22-sub-02",
+      "categoryId": "cat-22",
+      "slug": "cloud-migration",
+      "name": "Cloud Migration",
+      "description": "",
+      "order": 2,
+      "active": true
+    },
+    {
+      "id": "cat-22-sub-03",
+      "categoryId": "cat-22",
+      "slug": "cloud-infrastructure",
+      "name": "Cloud Infrastructure",
+      "description": "",
+      "order": 3,
+      "active": true
+    },
+    {
+      "id": "cat-22-sub-04",
+      "categoryId": "cat-22",
+      "slug": "server-administration",
+      "name": "Server Administration",
+      "description": "",
+      "order": 4,
+      "active": true
+    },
+    {
+      "id": "cat-22-sub-05",
+      "categoryId": "cat-22",
+      "slug": "network-management",
+      "name": "Network Management",
+      "description": "",
+      "order": 5,
+      "active": true
+    },
+    {
+      "id": "cat-22-sub-06",
+      "categoryId": "cat-22",
+      "slug": "endpoint-management",
+      "name": "Endpoint Management",
+      "description": "",
+      "order": 6,
+      "active": true
+    },
+    {
+      "id": "cat-22-sub-07",
+      "categoryId": "cat-22",
+      "slug": "it-helpdesk-outsourcing",
+      "name": "IT Helpdesk Outsourcing",
+      "description": "",
+      "order": 7,
+      "active": true
+    },
+    {
+      "id": "cat-22-sub-08",
+      "categoryId": "cat-22",
+      "slug": "infrastructure-monitoring",
+      "name": "Infrastructure Monitoring",
+      "description": "",
+      "order": 8,
+      "active": true
+    },
+    {
+      "id": "cat-22-sub-09",
+      "categoryId": "cat-22",
+      "slug": "disaster-recovery",
+      "name": "Disaster Recovery",
+      "description": "",
+      "order": 9,
+      "active": true
+    },
+    {
+      "id": "cat-22-sub-10",
+      "categoryId": "cat-22",
+      "slug": "technology-consulting",
+      "name": "Technology Consulting",
+      "description": "",
+      "order": 10,
+      "active": true
+    },
+    {
+      "id": "cat-23-sub-01",
+      "categoryId": "cat-23",
+      "slug": "security-assessments",
+      "name": "Security Assessments",
+      "description": "",
+      "order": 1,
+      "active": true
+    },
+    {
+      "id": "cat-23-sub-02",
+      "categoryId": "cat-23",
+      "slug": "penetration-testing",
+      "name": "Penetration Testing",
+      "description": "",
+      "order": 2,
+      "active": true
+    },
+    {
+      "id": "cat-23-sub-03",
+      "categoryId": "cat-23",
+      "slug": "cybersecurity-consulting",
+      "name": "Cybersecurity Consulting",
+      "description": "",
+      "order": 3,
+      "active": true
+    },
+    {
+      "id": "cat-23-sub-04",
+      "categoryId": "cat-23",
+      "slug": "security-monitoring",
+      "name": "Security Monitoring",
+      "description": "",
+      "order": 4,
+      "active": true
+    },
+    {
+      "id": "cat-23-sub-05",
+      "categoryId": "cat-23",
+      "slug": "incident-response",
+      "name": "Incident Response",
+      "description": "",
+      "order": 5,
+      "active": true
+    },
+    {
+      "id": "cat-23-sub-06",
+      "categoryId": "cat-23",
+      "slug": "identity-access-management",
+      "name": "Identity & Access Management",
+      "description": "",
+      "order": 6,
+      "active": true
+    },
+    {
+      "id": "cat-23-sub-07",
+      "categoryId": "cat-23",
+      "slug": "security-awareness-training",
+      "name": "Security Awareness Training",
+      "description": "",
+      "order": 7,
+      "active": true
+    },
+    {
+      "id": "cat-23-sub-08",
+      "categoryId": "cat-23",
+      "slug": "data-protection-consulting",
+      "name": "Data Protection Consulting",
+      "description": "",
+      "order": 8,
+      "active": true
+    },
+    {
+      "id": "cat-23-sub-09",
+      "categoryId": "cat-23",
+      "slug": "security-audits",
+      "name": "Security Audits",
+      "description": "",
+      "order": 9,
+      "active": true
+    },
+    {
+      "id": "cat-23-sub-10",
+      "categoryId": "cat-23",
+      "slug": "business-security-planning",
+      "name": "Business Security Planning",
+      "description": "",
+      "order": 10,
+      "active": true
+    },
+    {
+      "id": "cat-24-sub-01",
+      "categoryId": "cat-24",
+      "slug": "business-intelligence",
+      "name": "Business Intelligence",
+      "description": "",
+      "order": 1,
+      "active": true
+    },
+    {
+      "id": "cat-24-sub-02",
+      "categoryId": "cat-24",
+      "slug": "data-analytics",
+      "name": "Data Analytics",
+      "description": "",
+      "order": 2,
+      "active": true
+    },
+    {
+      "id": "cat-24-sub-03",
+      "categoryId": "cat-24",
+      "slug": "data-engineering",
+      "name": "Data Engineering",
+      "description": "",
+      "order": 3,
+      "active": true
+    },
+    {
+      "id": "cat-24-sub-04",
+      "categoryId": "cat-24",
+      "slug": "dashboard-development",
+      "name": "Dashboard Development",
+      "description": "",
+      "order": 4,
+      "active": true
+    },
+    {
+      "id": "cat-24-sub-05",
+      "categoryId": "cat-24",
+      "slug": "predictive-analytics",
+      "name": "Predictive Analytics",
+      "description": "",
+      "order": 5,
+      "active": true
+    },
+    {
+      "id": "cat-24-sub-06",
+      "categoryId": "cat-24",
+      "slug": "customer-research",
+      "name": "Customer Research",
+      "description": "",
+      "order": 6,
+      "active": true
+    },
+    {
+      "id": "cat-24-sub-07",
+      "categoryId": "cat-24",
+      "slug": "market-research",
+      "name": "Market Research",
+      "description": "",
+      "order": 7,
+      "active": true
+    },
+    {
+      "id": "cat-24-sub-08",
+      "categoryId": "cat-24",
+      "slug": "competitor-intelligence",
+      "name": "Competitor Intelligence",
+      "description": "",
+      "order": 8,
+      "active": true
+    },
+    {
+      "id": "cat-24-sub-09",
+      "categoryId": "cat-24",
+      "slug": "surveys-data-collection",
+      "name": "Surveys & Data Collection",
+      "description": "",
+      "order": 9,
+      "active": true
+    },
+    {
+      "id": "cat-24-sub-10",
+      "categoryId": "cat-24",
+      "slug": "research-reporting",
+      "name": "Research Reporting",
+      "description": "",
+      "order": 10,
+      "active": true
+    },
+    {
+      "id": "cat-25-sub-01",
+      "categoryId": "cat-25",
+      "slug": "e-commerce-implementation",
+      "name": "E-Commerce Implementation",
+      "description": "",
+      "order": 1,
+      "active": true
+    },
+    {
+      "id": "cat-25-sub-02",
+      "categoryId": "cat-25",
+      "slug": "marketplace-management",
+      "name": "Marketplace Management",
+      "description": "",
+      "order": 2,
+      "active": true
+    },
+    {
+      "id": "cat-25-sub-03",
+      "categoryId": "cat-25",
+      "slug": "product-catalog-management",
+      "name": "Product Catalog Management",
+      "description": "",
+      "order": 3,
+      "active": true
+    },
+    {
+      "id": "cat-25-sub-04",
+      "categoryId": "cat-25",
+      "slug": "online-store-optimization",
+      "name": "Online Store Optimization",
+      "description": "",
+      "order": 4,
+      "active": true
+    },
+    {
+      "id": "cat-25-sub-05",
+      "categoryId": "cat-25",
+      "slug": "e-commerce-fulfillment-coordination",
+      "name": "E-Commerce Fulfillment Coordination",
+      "description": "",
+      "order": 5,
+      "active": true
+    },
+    {
+      "id": "cat-25-sub-06",
+      "categoryId": "cat-25",
+      "slug": "marketplace-advertising",
+      "name": "Marketplace Advertising",
+      "description": "",
+      "order": 6,
+      "active": true
+    },
+    {
+      "id": "cat-25-sub-07",
+      "categoryId": "cat-25",
+      "slug": "product-listing-optimization",
+      "name": "Product Listing Optimization",
+      "description": "",
+      "order": 7,
+      "active": true
+    },
+    {
+      "id": "cat-25-sub-08",
+      "categoryId": "cat-25",
+      "slug": "subscription-business-systems",
+      "name": "Subscription Business Systems",
+      "description": "",
+      "order": 8,
+      "active": true
+    },
+    {
+      "id": "cat-25-sub-09",
+      "categoryId": "cat-25",
+      "slug": "online-sales-operations",
+      "name": "Online Sales Operations",
+      "description": "",
+      "order": 9,
+      "active": true
+    },
+    {
+      "id": "cat-25-sub-10",
+      "categoryId": "cat-25",
+      "slug": "e-commerce-analytics",
+      "name": "E-Commerce Analytics",
+      "description": "",
+      "order": 10,
+      "active": true
+    },
+    {
+      "id": "cat-26-sub-01",
+      "categoryId": "cat-26",
+      "slug": "payment-gateway-providers",
+      "name": "Payment Gateway Providers",
+      "description": "",
+      "order": 1,
+      "active": true
+    },
+    {
+      "id": "cat-26-sub-02",
+      "categoryId": "cat-26",
+      "slug": "merchant-payment-solutions",
+      "name": "Merchant Payment Solutions",
+      "description": "",
+      "order": 2,
+      "active": true
+    },
+    {
+      "id": "cat-26-sub-03",
+      "categoryId": "cat-26",
+      "slug": "payment-integration-specialists",
+      "name": "Payment Integration Specialists",
+      "description": "",
+      "order": 3,
+      "active": true
+    },
+    {
+      "id": "cat-26-sub-04",
+      "categoryId": "cat-26",
+      "slug": "billing-software-providers",
+      "name": "Billing Software Providers",
+      "description": "",
+      "order": 4,
+      "active": true
+    },
+    {
+      "id": "cat-26-sub-05",
+      "categoryId": "cat-26",
+      "slug": "subscription-billing-platforms",
+      "name": "Subscription Billing Platforms",
+      "description": "",
+      "order": 5,
+      "active": true
+    },
+    {
+      "id": "cat-26-sub-06",
+      "categoryId": "cat-26",
+      "slug": "reconciliation-solutions",
+      "name": "Reconciliation Solutions",
+      "description": "",
+      "order": 6,
+      "active": true
+    },
+    {
+      "id": "cat-26-sub-07",
+      "categoryId": "cat-26",
+      "slug": "merchant-onboarding-technology",
+      "name": "Merchant Onboarding Technology",
+      "description": "",
+      "order": 7,
+      "active": true
+    },
+    {
+      "id": "cat-26-sub-08",
+      "categoryId": "cat-26",
+      "slug": "fraud-prevention-technology",
+      "name": "Fraud Prevention Technology",
+      "description": "",
+      "order": 8,
+      "active": true
+    },
+    {
+      "id": "cat-26-sub-09",
+      "categoryId": "cat-26",
+      "slug": "financial-technology-consulting",
+      "name": "Financial Technology Consulting",
+      "description": "",
+      "order": 9,
+      "active": true
+    },
+    {
+      "id": "cat-26-sub-10",
+      "categoryId": "cat-26",
+      "slug": "financial-systems-integration",
+      "name": "Financial Systems Integration",
+      "description": "",
+      "order": 10,
+      "active": true
+    },
+    {
+      "id": "cat-27-sub-01",
+      "categoryId": "cat-27",
+      "slug": "procurement-consultants",
+      "name": "Procurement Consultants",
+      "description": "",
+      "order": 1,
+      "active": true
+    },
+    {
+      "id": "cat-27-sub-02",
+      "categoryId": "cat-27",
+      "slug": "supplier-sourcing",
+      "name": "Supplier Sourcing",
+      "description": "",
+      "order": 2,
+      "active": true
+    },
+    {
+      "id": "cat-27-sub-03",
+      "categoryId": "cat-27",
+      "slug": "vendor-evaluation",
+      "name": "Vendor Evaluation",
+      "description": "",
+      "order": 3,
+      "active": true
+    },
+    {
+      "id": "cat-27-sub-04",
+      "categoryId": "cat-27",
+      "slug": "strategic-procurement",
+      "name": "Strategic Procurement",
+      "description": "",
+      "order": 4,
+      "active": true
+    },
+    {
+      "id": "cat-27-sub-05",
+      "categoryId": "cat-27",
+      "slug": "contract-procurement-support",
+      "name": "Contract Procurement Support",
+      "description": "",
+      "order": 5,
+      "active": true
+    },
+    {
+      "id": "cat-27-sub-06",
+      "categoryId": "cat-27",
+      "slug": "supplier-relationship-management",
+      "name": "Supplier Relationship Management",
+      "description": "",
+      "order": 6,
+      "active": true
+    },
+    {
+      "id": "cat-27-sub-07",
+      "categoryId": "cat-27",
+      "slug": "cost-optimization",
+      "name": "Cost Optimization",
+      "description": "",
+      "order": 7,
+      "active": true
+    },
+    {
+      "id": "cat-27-sub-08",
+      "categoryId": "cat-27",
+      "slug": "procurement-technology",
+      "name": "Procurement Technology",
+      "description": "",
+      "order": 8,
+      "active": true
+    },
+    {
+      "id": "cat-27-sub-09",
+      "categoryId": "cat-27",
+      "slug": "vendor-onboarding",
+      "name": "Vendor Onboarding",
+      "description": "",
+      "order": 9,
+      "active": true
+    },
+    {
+      "id": "cat-27-sub-10",
+      "categoryId": "cat-27",
+      "slug": "outsourced-procurement",
+      "name": "Outsourced Procurement",
+      "description": "",
+      "order": 10,
+      "active": true
+    },
+    {
+      "id": "cat-28-sub-01",
+      "categoryId": "cat-28",
+      "slug": "supply-chain-consulting",
+      "name": "Supply Chain Consulting",
+      "description": "",
+      "order": 1,
+      "active": true
+    },
+    {
+      "id": "cat-28-sub-02",
+      "categoryId": "cat-28",
+      "slug": "freight-forwarding",
+      "name": "Freight Forwarding",
+      "description": "",
+      "order": 2,
+      "active": true
+    },
+    {
+      "id": "cat-28-sub-03",
+      "categoryId": "cat-28",
+      "slug": "warehousing",
+      "name": "Warehousing",
+      "description": "",
+      "order": 3,
+      "active": true
+    },
+    {
+      "id": "cat-28-sub-04",
+      "categoryId": "cat-28",
+      "slug": "inventory-management",
+      "name": "Inventory Management",
+      "description": "",
+      "order": 4,
+      "active": true
+    },
+    {
+      "id": "cat-28-sub-05",
+      "categoryId": "cat-28",
+      "slug": "third-party-logistics",
+      "name": "Third-Party Logistics",
+      "description": "",
+      "order": 5,
+      "active": true
+    },
+    {
+      "id": "cat-28-sub-06",
+      "categoryId": "cat-28",
+      "slug": "distribution",
+      "name": "Distribution",
+      "description": "",
+      "order": 6,
+      "active": true
+    },
+    {
+      "id": "cat-28-sub-07",
+      "categoryId": "cat-28",
+      "slug": "last-mile-delivery",
+      "name": "Last-Mile Delivery",
+      "description": "",
+      "order": 7,
+      "active": true
+    },
+    {
+      "id": "cat-28-sub-08",
+      "categoryId": "cat-28",
+      "slug": "cold-chain-logistics",
+      "name": "Cold-Chain Logistics",
+      "description": "",
+      "order": 8,
+      "active": true
+    },
+    {
+      "id": "cat-28-sub-09",
+      "categoryId": "cat-28",
+      "slug": "transportation-management",
+      "name": "Transportation Management",
+      "description": "",
+      "order": 9,
+      "active": true
+    },
+    {
+      "id": "cat-28-sub-10",
+      "categoryId": "cat-28",
+      "slug": "supply-chain-technology",
+      "name": "Supply Chain Technology",
+      "description": "",
+      "order": 10,
+      "active": true
+    },
+    {
+      "id": "cat-29-sub-01",
+      "categoryId": "cat-29",
+      "slug": "import-export-consulting",
+      "name": "Import & Export Consulting",
+      "description": "",
+      "order": 1,
+      "active": true
+    },
+    {
+      "id": "cat-29-sub-02",
+      "categoryId": "cat-29",
+      "slug": "international-market-entry",
+      "name": "International Market Entry",
+      "description": "",
+      "order": 2,
+      "active": true
+    },
+    {
+      "id": "cat-29-sub-03",
+      "categoryId": "cat-29",
+      "slug": "trade-documentation",
+      "name": "Trade Documentation",
+      "description": "",
+      "order": 3,
+      "active": true
+    },
+    {
+      "id": "cat-29-sub-04",
+      "categoryId": "cat-29",
+      "slug": "customs-brokerage",
+      "name": "Customs Brokerage",
+      "description": "",
+      "order": 4,
+      "active": true
+    },
+    {
+      "id": "cat-29-sub-05",
+      "categoryId": "cat-29",
+      "slug": "export-market-research",
+      "name": "Export Market Research",
+      "description": "",
+      "order": 5,
+      "active": true
+    },
+    {
+      "id": "cat-29-sub-06",
+      "categoryId": "cat-29",
+      "slug": "international-distribution",
+      "name": "International Distribution",
+      "description": "",
+      "order": 6,
+      "active": true
+    },
+    {
+      "id": "cat-29-sub-07",
+      "categoryId": "cat-29",
+      "slug": "trade-compliance",
+      "name": "Trade Compliance",
+      "description": "",
+      "order": 7,
+      "active": true
+    },
+    {
+      "id": "cat-29-sub-08",
+      "categoryId": "cat-29",
+      "slug": "cross-border-sourcing",
+      "name": "Cross-Border Sourcing",
+      "description": "",
+      "order": 8,
+      "active": true
+    },
+    {
+      "id": "cat-29-sub-09",
+      "categoryId": "cat-29",
+      "slug": "international-freight-coordination",
+      "name": "International Freight Coordination",
+      "description": "",
+      "order": 9,
+      "active": true
+    },
+    {
+      "id": "cat-29-sub-10",
+      "categoryId": "cat-29",
+      "slug": "global-expansion-specialists",
+      "name": "Global Expansion Specialists",
+      "description": "",
+      "order": 10,
+      "active": true
+    },
+    {
+      "id": "cat-30-sub-01",
+      "categoryId": "cat-30",
+      "slug": "contract-manufacturing",
+      "name": "Contract Manufacturing",
+      "description": "",
+      "order": 1,
+      "active": true
+    },
+    {
+      "id": "cat-30-sub-02",
+      "categoryId": "cat-30",
+      "slug": "original-equipment-manufacturing",
+      "name": "Original Equipment Manufacturing",
+      "description": "",
+      "order": 2,
+      "active": true
+    },
+    {
+      "id": "cat-30-sub-03",
+      "categoryId": "cat-30",
+      "slug": "industrial-sourcing",
+      "name": "Industrial Sourcing",
+      "description": "",
+      "order": 3,
+      "active": true
+    },
+    {
+      "id": "cat-30-sub-04",
+      "categoryId": "cat-30",
+      "slug": "manufacturing-consulting",
+      "name": "Manufacturing Consulting",
+      "description": "",
+      "order": 4,
+      "active": true
+    },
+    {
+      "id": "cat-30-sub-05",
+      "categoryId": "cat-30",
+      "slug": "production-planning",
+      "name": "Production Planning",
+      "description": "",
+      "order": 5,
+      "active": true
+    },
+    {
+      "id": "cat-30-sub-06",
+      "categoryId": "cat-30",
+      "slug": "industrial-automation",
+      "name": "Industrial Automation",
+      "description": "",
+      "order": 6,
+      "active": true
+    },
+    {
+      "id": "cat-30-sub-07",
+      "categoryId": "cat-30",
+      "slug": "machine-maintenance",
+      "name": "Machine Maintenance",
+      "description": "",
+      "order": 7,
+      "active": true
+    },
+    {
+      "id": "cat-30-sub-08",
+      "categoryId": "cat-30",
+      "slug": "quality-improvement",
+      "name": "Quality Improvement",
+      "description": "",
+      "order": 8,
+      "active": true
+    },
+    {
+      "id": "cat-30-sub-09",
+      "categoryId": "cat-30",
+      "slug": "industrial-component-suppliers",
+      "name": "Industrial Component Suppliers",
+      "description": "",
+      "order": 9,
+      "active": true
+    },
+    {
+      "id": "cat-30-sub-10",
+      "categoryId": "cat-30",
+      "slug": "manufacturing-technology",
+      "name": "Manufacturing Technology",
+      "description": "",
+      "order": 10,
+      "active": true
+    },
+    {
+      "id": "cat-31-sub-01",
+      "categoryId": "cat-31",
+      "slug": "mechanical-engineering",
+      "name": "Mechanical Engineering",
+      "description": "",
+      "order": 1,
+      "active": true
+    },
+    {
+      "id": "cat-31-sub-02",
+      "categoryId": "cat-31",
+      "slug": "electrical-engineering",
+      "name": "Electrical Engineering",
+      "description": "",
+      "order": 2,
+      "active": true
+    },
+    {
+      "id": "cat-31-sub-03",
+      "categoryId": "cat-31",
+      "slug": "civil-engineering",
+      "name": "Civil Engineering",
+      "description": "",
+      "order": 3,
+      "active": true
+    },
+    {
+      "id": "cat-31-sub-04",
+      "categoryId": "cat-31",
+      "slug": "industrial-engineering",
+      "name": "Industrial Engineering",
+      "description": "",
+      "order": 4,
+      "active": true
+    },
+    {
+      "id": "cat-31-sub-05",
+      "categoryId": "cat-31",
+      "slug": "process-engineering",
+      "name": "Process Engineering",
+      "description": "",
+      "order": 5,
+      "active": true
+    },
+    {
+      "id": "cat-31-sub-06",
+      "categoryId": "cat-31",
+      "slug": "structural-consultancy",
+      "name": "Structural Consultancy",
+      "description": "",
+      "order": 6,
+      "active": true
+    },
+    {
+      "id": "cat-31-sub-07",
+      "categoryId": "cat-31",
+      "slug": "product-engineering",
+      "name": "Product Engineering",
+      "description": "",
+      "order": 7,
+      "active": true
+    },
+    {
+      "id": "cat-31-sub-08",
+      "categoryId": "cat-31",
+      "slug": "technical-inspection",
+      "name": "Technical Inspection",
+      "description": "",
+      "order": 8,
+      "active": true
+    },
+    {
+      "id": "cat-31-sub-09",
+      "categoryId": "cat-31",
+      "slug": "engineering-project-management",
+      "name": "Engineering Project Management",
+      "description": "",
+      "order": 9,
+      "active": true
+    },
+    {
+      "id": "cat-31-sub-10",
+      "categoryId": "cat-31",
+      "slug": "technical-documentation",
+      "name": "Technical Documentation",
+      "description": "",
+      "order": 10,
+      "active": true
+    },
+    {
+      "id": "cat-32-sub-01",
+      "categoryId": "cat-32",
+      "slug": "architectural-firms",
+      "name": "Architectural Firms",
+      "description": "",
+      "order": 1,
+      "active": true
+    },
+    {
+      "id": "cat-32-sub-02",
+      "categoryId": "cat-32",
+      "slug": "interior-design",
+      "name": "Interior Design",
+      "description": "",
+      "order": 2,
+      "active": true
+    },
+    {
+      "id": "cat-32-sub-03",
+      "categoryId": "cat-32",
+      "slug": "commercial-fit-outs",
+      "name": "Commercial Fit-Outs",
+      "description": "",
+      "order": 3,
+      "active": true
+    },
+    {
+      "id": "cat-32-sub-04",
+      "categoryId": "cat-32",
+      "slug": "construction-project-management",
+      "name": "Construction Project Management",
+      "description": "",
+      "order": 4,
+      "active": true
+    },
+    {
+      "id": "cat-32-sub-05",
+      "categoryId": "cat-32",
+      "slug": "structural-design",
+      "name": "Structural Design",
+      "description": "",
+      "order": 5,
+      "active": true
+    },
+    {
+      "id": "cat-32-sub-06",
+      "categoryId": "cat-32",
+      "slug": "building-consultancy",
+      "name": "Building Consultancy",
+      "description": "",
+      "order": 6,
+      "active": true
+    },
+    {
+      "id": "cat-32-sub-07",
+      "categoryId": "cat-32",
+      "slug": "quantity-surveying",
+      "name": "Quantity Surveying",
+      "description": "",
+      "order": 7,
+      "active": true
+    },
+    {
+      "id": "cat-32-sub-08",
+      "categoryId": "cat-32",
+      "slug": "space-planning",
+      "name": "Space Planning",
+      "description": "",
+      "order": 8,
+      "active": true
+    },
+    {
+      "id": "cat-32-sub-09",
+      "categoryId": "cat-32",
+      "slug": "construction-procurement",
+      "name": "Construction Procurement",
+      "description": "",
+      "order": 9,
+      "active": true
+    },
+    {
+      "id": "cat-32-sub-10",
+      "categoryId": "cat-32",
+      "slug": "property-renovation",
+      "name": "Property Renovation",
+      "description": "",
+      "order": 10,
+      "active": true
+    },
+    {
+      "id": "cat-33-sub-01",
+      "categoryId": "cat-33",
+      "slug": "commercial-real-estate",
+      "name": "Commercial Real Estate",
+      "description": "",
+      "order": 1,
+      "active": true
+    },
+    {
+      "id": "cat-33-sub-02",
+      "categoryId": "cat-33",
+      "slug": "office-leasing",
+      "name": "Office Leasing",
+      "description": "",
+      "order": 2,
+      "active": true
+    },
+    {
+      "id": "cat-33-sub-03",
+      "categoryId": "cat-33",
+      "slug": "industrial-property",
+      "name": "Industrial Property",
+      "description": "",
+      "order": 3,
+      "active": true
+    },
+    {
+      "id": "cat-33-sub-04",
+      "categoryId": "cat-33",
+      "slug": "property-management",
+      "name": "Property Management",
+      "description": "",
+      "order": 4,
+      "active": true
+    },
+    {
+      "id": "cat-33-sub-05",
+      "categoryId": "cat-33",
+      "slug": "commercial-property-advisory",
+      "name": "Commercial Property Advisory",
+      "description": "",
+      "order": 5,
+      "active": true
+    },
+    {
+      "id": "cat-33-sub-06",
+      "categoryId": "cat-33",
+      "slug": "real-estate-valuation",
+      "name": "Real Estate Valuation",
+      "description": "",
+      "order": 6,
+      "active": true
+    },
+    {
+      "id": "cat-33-sub-07",
+      "categoryId": "cat-33",
+      "slug": "workplace-relocation",
+      "name": "Workplace Relocation",
+      "description": "",
+      "order": 7,
+      "active": true
+    },
+    {
+      "id": "cat-33-sub-08",
+      "categoryId": "cat-33",
+      "slug": "property-due-diligence",
+      "name": "Property Due Diligence",
+      "description": "",
+      "order": 8,
+      "active": true
+    },
+    {
+      "id": "cat-33-sub-09",
+      "categoryId": "cat-33",
+      "slug": "facilities-related-property-consulting",
+      "name": "Facilities-Related Property Consulting",
+      "description": "",
+      "order": 9,
+      "active": true
+    },
+    {
+      "id": "cat-33-sub-10",
+      "categoryId": "cat-33",
+      "slug": "real-estate-investment-support",
+      "name": "Real Estate Investment Support",
+      "description": "",
+      "order": 10,
+      "active": true
+    },
+    {
+      "id": "cat-34-sub-01",
+      "categoryId": "cat-34",
+      "slug": "facility-management",
+      "name": "Facility Management",
+      "description": "",
+      "order": 1,
+      "active": true
+    },
+    {
+      "id": "cat-34-sub-02",
+      "categoryId": "cat-34",
+      "slug": "commercial-cleaning",
+      "name": "Commercial Cleaning",
+      "description": "",
+      "order": 2,
+      "active": true
+    },
+    {
+      "id": "cat-34-sub-03",
+      "categoryId": "cat-34",
+      "slug": "office-maintenance",
+      "name": "Office Maintenance",
+      "description": "",
+      "order": 3,
+      "active": true
+    },
+    {
+      "id": "cat-34-sub-04",
+      "categoryId": "cat-34",
+      "slug": "security-services",
+      "name": "Security Services",
+      "description": "",
+      "order": 4,
+      "active": true
+    },
+    {
+      "id": "cat-34-sub-05",
+      "categoryId": "cat-34",
+      "slug": "workplace-management",
+      "name": "Workplace Management",
+      "description": "",
+      "order": 5,
+      "active": true
+    },
+    {
+      "id": "cat-34-sub-06",
+      "categoryId": "cat-34",
+      "slug": "building-operations",
+      "name": "Building Operations",
+      "description": "",
+      "order": 6,
+      "active": true
+    },
+    {
+      "id": "cat-34-sub-07",
+      "categoryId": "cat-34",
+      "slug": "energy-efficiency",
+      "name": "Energy Efficiency",
+      "description": "",
+      "order": 7,
+      "active": true
+    },
+    {
+      "id": "cat-34-sub-08",
+      "categoryId": "cat-34",
+      "slug": "workplace-technology",
+      "name": "Workplace Technology",
+      "description": "",
+      "order": 8,
+      "active": true
+    },
+    {
+      "id": "cat-34-sub-09",
+      "categoryId": "cat-34",
+      "slug": "maintenance-management",
+      "name": "Maintenance Management",
+      "description": "",
+      "order": 9,
+      "active": true
+    },
+    {
+      "id": "cat-34-sub-10",
+      "categoryId": "cat-34",
+      "slug": "office-relocation",
+      "name": "Office Relocation",
+      "description": "",
+      "order": 10,
+      "active": true
+    },
+    {
+      "id": "cat-35-sub-01",
+      "categoryId": "cat-35",
+      "slug": "energy-consulting",
+      "name": "Energy Consulting",
+      "description": "",
+      "order": 1,
+      "active": true
+    },
+    {
+      "id": "cat-35-sub-02",
+      "categoryId": "cat-35",
+      "slug": "renewable-energy-specialists",
+      "name": "Renewable Energy Specialists",
+      "description": "",
+      "order": 2,
+      "active": true
+    },
+    {
+      "id": "cat-35-sub-03",
+      "categoryId": "cat-35",
+      "slug": "solar-installation-providers",
+      "name": "Solar Installation Providers",
+      "description": "",
+      "order": 3,
+      "active": true
+    },
+    {
+      "id": "cat-35-sub-04",
+      "categoryId": "cat-35",
+      "slug": "energy-audits",
+      "name": "Energy Audits",
+      "description": "",
+      "order": 4,
+      "active": true
+    },
+    {
+      "id": "cat-35-sub-05",
+      "categoryId": "cat-35",
+      "slug": "utility-management",
+      "name": "Utility Management",
+      "description": "",
+      "order": 5,
+      "active": true
+    },
+    {
+      "id": "cat-35-sub-06",
+      "categoryId": "cat-35",
+      "slug": "sustainability-consulting",
+      "name": "Sustainability Consulting",
+      "description": "",
+      "order": 6,
+      "active": true
+    },
+    {
+      "id": "cat-35-sub-07",
+      "categoryId": "cat-35",
+      "slug": "esg-advisory",
+      "name": "ESG Advisory",
+      "description": "",
+      "order": 7,
+      "active": true
+    },
+    {
+      "id": "cat-35-sub-08",
+      "categoryId": "cat-35",
+      "slug": "carbon-accounting",
+      "name": "Carbon Accounting",
+      "description": "",
+      "order": 8,
+      "active": true
+    },
+    {
+      "id": "cat-35-sub-09",
+      "categoryId": "cat-35",
+      "slug": "environmental-compliance",
+      "name": "Environmental Compliance",
+      "description": "",
+      "order": 9,
+      "active": true
+    },
+    {
+      "id": "cat-35-sub-10",
+      "categoryId": "cat-35",
+      "slug": "resource-efficiency",
+      "name": "Resource Efficiency",
+      "description": "",
+      "order": 10,
+      "active": true
+    },
+    {
+      "id": "cat-36-sub-01",
+      "categoryId": "cat-36",
+      "slug": "environmental-assessments",
+      "name": "Environmental Assessments",
+      "description": "",
+      "order": 1,
+      "active": true
+    },
+    {
+      "id": "cat-36-sub-02",
+      "categoryId": "cat-36",
+      "slug": "workplace-safety-consulting",
+      "name": "Workplace Safety Consulting",
+      "description": "",
+      "order": 2,
+      "active": true
+    },
+    {
+      "id": "cat-36-sub-03",
+      "categoryId": "cat-36",
+      "slug": "occupational-health-safety",
+      "name": "Occupational Health & Safety",
+      "description": "",
+      "order": 3,
+      "active": true
+    },
+    {
+      "id": "cat-36-sub-04",
+      "categoryId": "cat-36",
+      "slug": "environmental-management-systems",
+      "name": "Environmental Management Systems",
+      "description": "",
+      "order": 4,
+      "active": true
+    },
+    {
+      "id": "cat-36-sub-05",
+      "categoryId": "cat-36",
+      "slug": "industrial-safety",
+      "name": "Industrial Safety",
+      "description": "",
+      "order": 5,
+      "active": true
+    },
+    {
+      "id": "cat-36-sub-06",
+      "categoryId": "cat-36",
+      "slug": "environmental-monitoring",
+      "name": "Environmental Monitoring",
+      "description": "",
+      "order": 6,
+      "active": true
+    },
+    {
+      "id": "cat-36-sub-07",
+      "categoryId": "cat-36",
+      "slug": "waste-management-consulting",
+      "name": "Waste Management Consulting",
+      "description": "",
+      "order": 7,
+      "active": true
+    },
+    {
+      "id": "cat-36-sub-08",
+      "categoryId": "cat-36",
+      "slug": "safety-audits",
+      "name": "Safety Audits",
+      "description": "",
+      "order": 8,
+      "active": true
+    },
+    {
+      "id": "cat-36-sub-09",
+      "categoryId": "cat-36",
+      "slug": "sustainability-reporting",
+      "name": "Sustainability Reporting",
+      "description": "",
+      "order": 9,
+      "active": true
+    },
+    {
+      "id": "cat-36-sub-10",
+      "categoryId": "cat-36",
+      "slug": "environmental-compliance",
+      "name": "Environmental Compliance",
+      "description": "",
+      "order": 10,
+      "active": true
+    },
+    {
+      "id": "cat-37-sub-01",
+      "categoryId": "cat-37",
+      "slug": "healthcare-it-providers",
+      "name": "Healthcare IT Providers",
+      "description": "",
+      "order": 1,
+      "active": true
+    },
+    {
+      "id": "cat-37-sub-02",
+      "categoryId": "cat-37",
+      "slug": "hospital-management-consulting",
+      "name": "Hospital Management Consulting",
+      "description": "",
+      "order": 2,
+      "active": true
+    },
+    {
+      "id": "cat-37-sub-03",
+      "categoryId": "cat-37",
+      "slug": "medical-equipment-suppliers",
+      "name": "Medical Equipment Suppliers",
+      "description": "",
+      "order": 3,
+      "active": true
+    },
+    {
+      "id": "cat-37-sub-04",
+      "categoryId": "cat-37",
+      "slug": "healthcare-staffing",
+      "name": "Healthcare Staffing",
+      "description": "",
+      "order": 4,
+      "active": true
+    },
+    {
+      "id": "cat-37-sub-05",
+      "categoryId": "cat-37",
+      "slug": "healthcare-administration",
+      "name": "Healthcare Administration",
+      "description": "",
+      "order": 5,
+      "active": true
+    },
+    {
+      "id": "cat-37-sub-06",
+      "categoryId": "cat-37",
+      "slug": "medical-billing-services",
+      "name": "Medical Billing Services",
+      "description": "",
+      "order": 6,
+      "active": true
+    },
+    {
+      "id": "cat-37-sub-07",
+      "categoryId": "cat-37",
+      "slug": "healthcare-marketing",
+      "name": "Healthcare Marketing",
+      "description": "",
+      "order": 7,
+      "active": true
+    },
+    {
+      "id": "cat-37-sub-08",
+      "categoryId": "cat-37",
+      "slug": "clinical-research-support",
+      "name": "Clinical Research Support",
+      "description": "",
+      "order": 8,
+      "active": true
+    },
+    {
+      "id": "cat-37-sub-09",
+      "categoryId": "cat-37",
+      "slug": "healthcare-compliance-consulting",
+      "name": "Healthcare Compliance Consulting",
+      "description": "",
+      "order": 9,
+      "active": true
+    },
+    {
+      "id": "cat-37-sub-10",
+      "categoryId": "cat-37",
+      "slug": "medical-logistics",
+      "name": "Medical Logistics",
+      "description": "",
+      "order": 10,
+      "active": true
+    },
+    {
+      "id": "cat-38-sub-01",
+      "categoryId": "cat-38",
+      "slug": "pharmaceutical-manufacturing-specialists",
+      "name": "Pharmaceutical Manufacturing Specialists",
+      "description": "",
+      "order": 1,
+      "active": true
+    },
+    {
+      "id": "cat-38-sub-02",
+      "categoryId": "cat-38",
+      "slug": "laboratory-equipment-suppliers",
+      "name": "Laboratory Equipment Suppliers",
+      "description": "",
+      "order": 2,
+      "active": true
+    },
+    {
+      "id": "cat-38-sub-03",
+      "categoryId": "cat-38",
+      "slug": "life-sciences-consulting",
+      "name": "Life-Sciences Consulting",
+      "description": "",
+      "order": 3,
+      "active": true
+    },
+    {
+      "id": "cat-38-sub-04",
+      "categoryId": "cat-38",
+      "slug": "clinical-research-organizations",
+      "name": "Clinical Research Organizations",
+      "description": "",
+      "order": 4,
+      "active": true
+    },
+    {
+      "id": "cat-38-sub-05",
+      "categoryId": "cat-38",
+      "slug": "regulatory-affairs-consulting",
+      "name": "Regulatory Affairs Consulting",
+      "description": "",
+      "order": 5,
+      "active": true
+    },
+    {
+      "id": "cat-38-sub-06",
+      "categoryId": "cat-38",
+      "slug": "pharmaceutical-packaging",
+      "name": "Pharmaceutical Packaging",
+      "description": "",
+      "order": 6,
+      "active": true
+    },
+    {
+      "id": "cat-38-sub-07",
+      "categoryId": "cat-38",
+      "slug": "laboratory-testing-providers",
+      "name": "Laboratory Testing Providers",
+      "description": "",
+      "order": 7,
+      "active": true
+    },
+    {
+      "id": "cat-38-sub-08",
+      "categoryId": "cat-38",
+      "slug": "medical-research-services",
+      "name": "Medical Research Services",
+      "description": "",
+      "order": 8,
+      "active": true
+    },
+    {
+      "id": "cat-38-sub-09",
+      "categoryId": "cat-38",
+      "slug": "quality-assurance-consulting",
+      "name": "Quality Assurance Consulting",
+      "description": "",
+      "order": 9,
+      "active": true
+    },
+    {
+      "id": "cat-38-sub-10",
+      "categoryId": "cat-38",
+      "slug": "pharmaceutical-distribution",
+      "name": "Pharmaceutical Distribution",
+      "description": "",
+      "order": 10,
+      "active": true
+    },
+    {
+      "id": "cat-39-sub-01",
+      "categoryId": "cat-39",
+      "slug": "agricultural-technology-providers",
+      "name": "Agricultural Technology Providers",
+      "description": "",
+      "order": 1,
+      "active": true
+    },
+    {
+      "id": "cat-39-sub-02",
+      "categoryId": "cat-39",
+      "slug": "farm-equipment-suppliers",
+      "name": "Farm Equipment Suppliers",
+      "description": "",
+      "order": 2,
+      "active": true
+    },
+    {
+      "id": "cat-39-sub-03",
+      "categoryId": "cat-39",
+      "slug": "food-processing",
+      "name": "Food Processing",
+      "description": "",
+      "order": 3,
+      "active": true
+    },
+    {
+      "id": "cat-39-sub-04",
+      "categoryId": "cat-39",
+      "slug": "food-packaging",
+      "name": "Food Packaging",
+      "description": "",
+      "order": 4,
+      "active": true
+    },
+    {
+      "id": "cat-39-sub-05",
+      "categoryId": "cat-39",
+      "slug": "agribusiness-consulting",
+      "name": "Agribusiness Consulting",
+      "description": "",
+      "order": 5,
+      "active": true
+    },
+    {
+      "id": "cat-39-sub-06",
+      "categoryId": "cat-39",
+      "slug": "agricultural-logistics",
+      "name": "Agricultural Logistics",
+      "description": "",
+      "order": 6,
+      "active": true
+    },
+    {
+      "id": "cat-39-sub-07",
+      "categoryId": "cat-39",
+      "slug": "cold-storage",
+      "name": "Cold Storage",
+      "description": "",
+      "order": 7,
+      "active": true
+    },
+    {
+      "id": "cat-39-sub-08",
+      "categoryId": "cat-39",
+      "slug": "food-distribution",
+      "name": "Food Distribution",
+      "description": "",
+      "order": 8,
+      "active": true
+    },
+    {
+      "id": "cat-39-sub-09",
+      "categoryId": "cat-39",
+      "slug": "agricultural-sourcing",
+      "name": "Agricultural Sourcing",
+      "description": "",
+      "order": 9,
+      "active": true
+    },
+    {
+      "id": "cat-39-sub-10",
+      "categoryId": "cat-39",
+      "slug": "food-safety-consulting",
+      "name": "Food Safety Consulting",
+      "description": "",
+      "order": 10,
+      "active": true
+    },
+    {
+      "id": "cat-40-sub-01",
+      "categoryId": "cat-40",
+      "slug": "wholesale-suppliers",
+      "name": "Wholesale Suppliers",
+      "description": "",
+      "order": 1,
+      "active": true
+    },
+    {
+      "id": "cat-40-sub-02",
+      "categoryId": "cat-40",
+      "slug": "retail-operations-consulting",
+      "name": "Retail Operations Consulting",
+      "description": "",
+      "order": 2,
+      "active": true
+    },
+    {
+      "id": "cat-40-sub-03",
+      "categoryId": "cat-40",
+      "slug": "distributor-discovery",
+      "name": "Distributor Discovery",
+      "description": "",
+      "order": 3,
+      "active": true
+    },
+    {
+      "id": "cat-40-sub-04",
+      "categoryId": "cat-40",
+      "slug": "retail-technology",
+      "name": "Retail Technology",
+      "description": "",
+      "order": 4,
+      "active": true
+    },
+    {
+      "id": "cat-40-sub-05",
+      "categoryId": "cat-40",
+      "slug": "inventory-planning",
+      "name": "Inventory Planning",
+      "description": "",
+      "order": 5,
+      "active": true
+    },
+    {
+      "id": "cat-40-sub-06",
+      "categoryId": "cat-40",
+      "slug": "merchandising-services",
+      "name": "Merchandising Services",
+      "description": "",
+      "order": 6,
+      "active": true
+    },
+    {
+      "id": "cat-40-sub-07",
+      "categoryId": "cat-40",
+      "slug": "retail-analytics",
+      "name": "Retail Analytics",
+      "description": "",
+      "order": 7,
+      "active": true
+    },
+    {
+      "id": "cat-40-sub-08",
+      "categoryId": "cat-40",
+      "slug": "franchise-distribution",
+      "name": "Franchise Distribution",
+      "description": "",
+      "order": 8,
+      "active": true
+    },
+    {
+      "id": "cat-40-sub-09",
+      "categoryId": "cat-40",
+      "slug": "product-sourcing",
+      "name": "Product Sourcing",
+      "description": "",
+      "order": 9,
+      "active": true
+    },
+    {
+      "id": "cat-40-sub-10",
+      "categoryId": "cat-40",
+      "slug": "store-operations-support",
+      "name": "Store Operations Support",
+      "description": "",
+      "order": 10,
+      "active": true
+    },
+    {
+      "id": "cat-41-sub-01",
+      "categoryId": "cat-41",
+      "slug": "automotive-suppliers",
+      "name": "Automotive Suppliers",
+      "description": "",
+      "order": 1,
+      "active": true
+    },
+    {
+      "id": "cat-41-sub-02",
+      "categoryId": "cat-41",
+      "slug": "fleet-management",
+      "name": "Fleet Management",
+      "description": "",
+      "order": 2,
+      "active": true
+    },
+    {
+      "id": "cat-41-sub-03",
+      "categoryId": "cat-41",
+      "slug": "vehicle-maintenance-specialists",
+      "name": "Vehicle Maintenance Specialists",
+      "description": "",
+      "order": 3,
+      "active": true
+    },
+    {
+      "id": "cat-41-sub-04",
+      "categoryId": "cat-41",
+      "slug": "automotive-technology",
+      "name": "Automotive Technology",
+      "description": "",
+      "order": 4,
+      "active": true
+    },
+    {
+      "id": "cat-41-sub-05",
+      "categoryId": "cat-41",
+      "slug": "mobility-solutions",
+      "name": "Mobility Solutions",
+      "description": "",
+      "order": 5,
+      "active": true
+    },
+    {
+      "id": "cat-41-sub-06",
+      "categoryId": "cat-41",
+      "slug": "fleet-leasing-providers",
+      "name": "Fleet Leasing Providers",
+      "description": "",
+      "order": 6,
+      "active": true
+    },
+    {
+      "id": "cat-41-sub-07",
+      "categoryId": "cat-41",
+      "slug": "automotive-logistics",
+      "name": "Automotive Logistics",
+      "description": "",
+      "order": 7,
+      "active": true
+    },
+    {
+      "id": "cat-41-sub-08",
+      "categoryId": "cat-41",
+      "slug": "ev-infrastructure-specialists",
+      "name": "EV Infrastructure Specialists",
+      "description": "",
+      "order": 8,
+      "active": true
+    },
+    {
+      "id": "cat-41-sub-09",
+      "categoryId": "cat-41",
+      "slug": "automotive-manufacturing-support",
+      "name": "Automotive Manufacturing Support",
+      "description": "",
+      "order": 9,
+      "active": true
+    },
+    {
+      "id": "cat-41-sub-10",
+      "categoryId": "cat-41",
+      "slug": "transportation-consulting",
+      "name": "Transportation Consulting",
+      "description": "",
+      "order": 10,
+      "active": true
+    },
+    {
+      "id": "cat-42-sub-01",
+      "categoryId": "cat-42",
+      "slug": "business-connectivity-providers",
+      "name": "Business Connectivity Providers",
+      "description": "",
+      "order": 1,
+      "active": true
+    },
+    {
+      "id": "cat-42-sub-02",
+      "categoryId": "cat-42",
+      "slug": "enterprise-internet-solutions",
+      "name": "Enterprise Internet Solutions",
+      "description": "",
+      "order": 2,
+      "active": true
+    },
+    {
+      "id": "cat-42-sub-03",
+      "categoryId": "cat-42",
+      "slug": "telecommunications-consulting",
+      "name": "Telecommunications Consulting",
+      "description": "",
+      "order": 3,
+      "active": true
+    },
+    {
+      "id": "cat-42-sub-04",
+      "categoryId": "cat-42",
+      "slug": "network-infrastructure",
+      "name": "Network Infrastructure",
+      "description": "",
+      "order": 4,
+      "active": true
+    },
+    {
+      "id": "cat-42-sub-05",
+      "categoryId": "cat-42",
+      "slug": "unified-communications",
+      "name": "Unified Communications",
+      "description": "",
+      "order": 5,
+      "active": true
+    },
+    {
+      "id": "cat-42-sub-06",
+      "categoryId": "cat-42",
+      "slug": "business-telephony",
+      "name": "Business Telephony",
+      "description": "",
+      "order": 6,
+      "active": true
+    },
+    {
+      "id": "cat-42-sub-07",
+      "categoryId": "cat-42",
+      "slug": "contact-centre-technology",
+      "name": "Contact Centre Technology",
+      "description": "",
+      "order": 7,
+      "active": true
+    },
+    {
+      "id": "cat-42-sub-08",
+      "categoryId": "cat-42",
+      "slug": "network-deployment",
+      "name": "Network Deployment",
+      "description": "",
+      "order": 8,
+      "active": true
+    },
+    {
+      "id": "cat-42-sub-09",
+      "categoryId": "cat-42",
+      "slug": "connectivity-management",
+      "name": "Connectivity Management",
+      "description": "",
+      "order": 9,
+      "active": true
+    },
+    {
+      "id": "cat-42-sub-10",
+      "categoryId": "cat-42",
+      "slug": "telecommunications-systems-integration",
+      "name": "Telecommunications Systems Integration",
+      "description": "",
+      "order": 10,
+      "active": true
+    },
+    {
+      "id": "cat-43-sub-01",
+      "categoryId": "cat-43",
+      "slug": "corporate-travel-management",
+      "name": "Corporate Travel Management",
+      "description": "",
+      "order": 1,
+      "active": true
+    },
+    {
+      "id": "cat-43-sub-02",
+      "categoryId": "cat-43",
+      "slug": "business-travel-providers",
+      "name": "Business Travel Providers",
+      "description": "",
+      "order": 2,
+      "active": true
+    },
+    {
+      "id": "cat-43-sub-03",
+      "categoryId": "cat-43",
+      "slug": "corporate-hotel-programs",
+      "name": "Corporate Hotel Programs",
+      "description": "",
+      "order": 3,
+      "active": true
+    },
+    {
+      "id": "cat-43-sub-04",
+      "categoryId": "cat-43",
+      "slug": "corporate-event-management",
+      "name": "Corporate Event Management",
+      "description": "",
+      "order": 4,
+      "active": true
+    },
+    {
+      "id": "cat-43-sub-05",
+      "categoryId": "cat-43",
+      "slug": "exhibition-organizers",
+      "name": "Exhibition Organizers",
+      "description": "",
+      "order": 5,
+      "active": true
+    },
+    {
+      "id": "cat-43-sub-06",
+      "categoryId": "cat-43",
+      "slug": "conference-production",
+      "name": "Conference Production",
+      "description": "",
+      "order": 6,
+      "active": true
+    },
+    {
+      "id": "cat-43-sub-07",
+      "categoryId": "cat-43",
+      "slug": "event-technology",
+      "name": "Event Technology",
+      "description": "",
+      "order": 7,
+      "active": true
+    },
+    {
+      "id": "cat-43-sub-08",
+      "categoryId": "cat-43",
+      "slug": "corporate-hospitality",
+      "name": "Corporate Hospitality",
+      "description": "",
+      "order": 8,
+      "active": true
+    },
+    {
+      "id": "cat-43-sub-09",
+      "categoryId": "cat-43",
+      "slug": "business-accommodation",
+      "name": "Business Accommodation",
+      "description": "",
+      "order": 9,
+      "active": true
+    },
+    {
+      "id": "cat-43-sub-10",
+      "categoryId": "cat-43",
+      "slug": "corporate-transportation-coordination",
+      "name": "Corporate Transportation Coordination",
+      "description": "",
+      "order": 10,
+      "active": true
+    },
+    {
+      "id": "cat-44-sub-01",
+      "categoryId": "cat-44",
+      "slug": "translation-services",
+      "name": "Translation Services",
+      "description": "",
+      "order": 1,
+      "active": true
+    },
+    {
+      "id": "cat-44-sub-02",
+      "categoryId": "cat-44",
+      "slug": "localization-consulting",
+      "name": "Localization Consulting",
+      "description": "",
+      "order": 2,
+      "active": true
+    },
+    {
+      "id": "cat-44-sub-03",
+      "categoryId": "cat-44",
+      "slug": "technical-writing",
+      "name": "Technical Writing",
+      "description": "",
+      "order": 3,
+      "active": true
+    },
+    {
+      "id": "cat-44-sub-04",
+      "categoryId": "cat-44",
+      "slug": "documentation-services",
+      "name": "Documentation Services",
+      "description": "",
+      "order": 4,
+      "active": true
+    },
+    {
+      "id": "cat-44-sub-05",
+      "categoryId": "cat-44",
+      "slug": "business-transcription",
+      "name": "Business Transcription",
+      "description": "",
+      "order": 5,
+      "active": true
+    },
+    {
+      "id": "cat-44-sub-06",
+      "categoryId": "cat-44",
+      "slug": "multilingual-customer-support",
+      "name": "Multilingual Customer Support",
+      "description": "",
+      "order": 6,
+      "active": true
+    },
+    {
+      "id": "cat-44-sub-07",
+      "categoryId": "cat-44",
+      "slug": "interpretation",
+      "name": "Interpretation",
+      "description": "",
+      "order": 7,
+      "active": true
+    },
+    {
+      "id": "cat-44-sub-08",
+      "categoryId": "cat-44",
+      "slug": "content-localization",
+      "name": "Content Localization",
+      "description": "",
+      "order": 8,
+      "active": true
+    },
+    {
+      "id": "cat-44-sub-09",
+      "categoryId": "cat-44",
+      "slug": "corporate-editing",
+      "name": "Corporate Editing",
+      "description": "",
+      "order": 9,
+      "active": true
+    },
+    {
+      "id": "cat-44-sub-10",
+      "categoryId": "cat-44",
+      "slug": "document-digitization",
+      "name": "Document Digitization",
+      "description": "",
+      "order": 10,
+      "active": true
+    },
+    {
+      "id": "cat-45-sub-01",
+      "categoryId": "cat-45",
+      "slug": "company-formation-support",
+      "name": "Company Formation Support",
+      "description": "",
+      "order": 1,
+      "active": true
+    },
+    {
+      "id": "cat-45-sub-02",
+      "categoryId": "cat-45",
+      "slug": "business-licensing-consultants",
+      "name": "Business Licensing Consultants",
+      "description": "",
+      "order": 2,
+      "active": true
+    },
+    {
+      "id": "cat-45-sub-03",
+      "categoryId": "cat-45",
+      "slug": "franchise-consultants",
+      "name": "Franchise Consultants",
+      "description": "",
+      "order": 3,
+      "active": true
+    },
+    {
+      "id": "cat-45-sub-04",
+      "categoryId": "cat-45",
+      "slug": "franchise-operators",
+      "name": "Franchise Operators",
+      "description": "",
+      "order": 4,
+      "active": true
+    },
+    {
+      "id": "cat-45-sub-05",
+      "categoryId": "cat-45",
+      "slug": "business-valuation",
+      "name": "Business Valuation",
+      "description": "",
+      "order": 5,
+      "active": true
+    },
+    {
+      "id": "cat-45-sub-06",
+      "categoryId": "cat-45",
+      "slug": "business-succession-advisory",
+      "name": "Business Succession Advisory",
+      "description": "",
+      "order": 6,
+      "active": true
+    },
+    {
+      "id": "cat-45-sub-07",
+      "categoryId": "cat-45",
+      "slug": "corporate-administration-support",
+      "name": "Corporate Administration Support",
+      "description": "",
+      "order": 7,
+      "active": true
+    },
+    {
+      "id": "cat-45-sub-08",
+      "categoryId": "cat-45",
+      "slug": "business-continuity-services",
+      "name": "Business Continuity Services",
+      "description": "",
+      "order": 8,
+      "active": true
+    },
+    {
+      "id": "cat-45-sub-09",
+      "categoryId": "cat-45",
+      "slug": "industry-specific-consulting",
+      "name": "Industry-Specific Consulting",
+      "description": "",
+      "order": 9,
+      "active": true
+    },
+    {
+      "id": "cat-45-sub-10",
+      "categoryId": "cat-45",
+      "slug": "strategic-commercial-alliances",
+      "name": "Strategic Commercial Alliances",
+      "description": "",
+      "order": 10,
+      "active": true
+    }
+  ]
+}

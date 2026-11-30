@@ -4,11 +4,13 @@ import { ERROR_CODES } from '../../config/error-codes.js';
 import { prisma } from '../../db/prisma.js';
 import { withTransaction, type TxClient } from '../../db/transaction.js';
 import { ActivityVisibility, MembershipRole, type User, type UserSession } from '../../generated/prisma/client.js';
+import { cloudflareClient } from '../../integrations/cloudflare/cloudflare.client.js';
 import { ApiError } from '../../utils/ApiError.js';
 import { hashPassword, verifyPassword } from '../../utils/password.js';
 import type { ClientInfo } from '../../utils/request.js';
 import { generateRefreshToken, hashToken, signAccessToken } from '../../utils/token.js';
 import { activityRepository } from '../activity/activity.repository.js';
+import { categoryService } from '../category/category.service.js';
 import { organizationRepository } from '../organization/organization.repository.js';
 import { organizationService } from '../organization/organization.service.js';
 import { requestService } from '../request/request.service.js';
@@ -75,7 +77,8 @@ const buildSessionView = async (user: User) => {
 };
 
 export const authService = {
-  login: async ({ email, password }: LoginInput, client: ClientInfo) => {
+  login: async ({ email, password, IdentityToken }: LoginInput, client: ClientInfo) => {
+    await cloudflareClient.verifyTurnstile(IdentityToken);
     const user = await authRepository.findUserByEmail(email);
     const passwordMatches = await verifyPassword(password, user?.passwordHash ?? DUMMY_PASSWORD_HASH);
 
@@ -123,8 +126,11 @@ export const authService = {
 
   // Account, company, owner membership, requests, events and session are created together or not at all.
   // Registration numbers are verified before the transaction so no DB connection waits on the external check.
+  // Categories are checked before that check, then again in the transaction in case an admin changed them meanwhile.
   registerCompany: async (input: CompanyRegistrationInput, client: ClientInfo) => {
-    const { contact, org, requirements, policyVersion } = input;
+    const { contact, org, requirements, policyVersion, IdentityToken } = input;
+    await cloudflareClient.verifyTurnstile(IdentityToken);
+    await categoryService.resolveRequirements(prisma, requirements);
     await assertEmailAvailable(prisma, contact.email);
     const [passwordHash, verification] = await Promise.all([
       hashPassword(contact.password),
@@ -165,7 +171,7 @@ export const authService = {
       const requests = await requestService.createMany(tx, {
         orgId: organization.id,
         userId: user.id,
-        requirements,
+        requirements: await categoryService.resolveRequirements(tx, requirements),
         policyVersion,
       });
       const tokens = await startSession(tx, user, client);

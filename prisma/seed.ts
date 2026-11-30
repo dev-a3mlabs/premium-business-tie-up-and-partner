@@ -1,5 +1,7 @@
+import { readFile } from 'node:fs/promises';
 import { z } from 'zod';
 import { prisma } from '../src/db/prisma.js';
+import type { Prisma } from '../src/generated/prisma/client.js';
 import { hashPassword } from '../src/utils/password.js';
 import { logger } from '../src/utils/logger.js';
 
@@ -35,7 +37,35 @@ const seedPlatformAdmin = async () => {
   logger.info(`Platform admin created (${PLATFORM_ADMIN_EMAIL})`);
 };
 
-seedPlatformAdmin()
+// Inserts only ids that are missing, so a rerun never duplicates rows or resets admin edits.
+// A slug clash with an existing row fails the seed instead of being skipped.
+const seedCategories = async () => {
+  const file = await readFile(new URL('./data/categories.json', import.meta.url), 'utf8');
+  const { categories, subcategories } = JSON.parse(file) as {
+    categories: Prisma.CategoryCreateManyInput[];
+    subcategories: Prisma.SubcategoryCreateManyInput[];
+  };
+
+  const [existingCategories, existingSubcategories] = await Promise.all([
+    prisma.category.findMany({ select: { id: true } }),
+    prisma.subcategory.findMany({ select: { id: true } }),
+  ]);
+  const categoryIds = new Set(existingCategories.map((row) => row.id));
+  const subcategoryIds = new Set(existingSubcategories.map((row) => row.id));
+
+  const [addedCategories, addedSubcategories] = await prisma.$transaction([
+    prisma.category.createMany({ data: categories.filter((row) => !categoryIds.has(row.id!)) }),
+    prisma.subcategory.createMany({ data: subcategories.filter((row) => !subcategoryIds.has(row.id!)) }),
+  ]);
+  logger.info(`Categories seeded: ${addedCategories.count} categories, ${addedSubcategories.count} subcategories added`);
+};
+
+const seed = async () => {
+  await seedPlatformAdmin();
+  await seedCategories();
+};
+
+seed()
   .catch((err) => {
     logger.error('Seed failed:', err);
     process.exitCode = 1;

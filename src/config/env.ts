@@ -14,6 +14,7 @@ const envSchema = z.object({
   TARTAN_USERNAME: z.string().min(1, 'TARTAN_USERNAME is required'),
   TARTAN_PASSWORD: z.string().min(1, 'TARTAN_PASSWORD is required'),
   TARTAN_TIMEOUT_MS: z.coerce.number().int().positive().default(15000),
+  CLOUDFLARE_SECRET_API_KEY: z.string().min(1, 'CLOUDFLARE_SECRET_API_KEY is required'),
 });
 
 const parsed = envSchema.safeParse(process.env);

@@ -7,6 +7,7 @@ import { ApiError } from '../../utils/ApiError.js';
 import { toPage } from '../../utils/pagination.js';
 import { activityRepository } from '../activity/activity.repository.js';
 import { activityService } from '../activity/activity.service.js';
+import { categoryService } from '../category/category.service.js';
 import { introductionRepository } from '../introduction/introduction.repository.js';
 import { introductionService } from '../introduction/introduction.service.js';
 import { organizationRepository } from '../organization/organization.repository.js';
@@ -71,8 +72,13 @@ export const companyService = {
   },
 
   createRequests: async (org: Organization, user: User, { requirements, policyVersion }: CreateRequestsInput) => {
-    const requests = await withTransaction((tx) =>
-      requestService.createMany(tx, { orgId: org.id, userId: user.id, requirements, policyVersion }),
+    const requests = await withTransaction(async (tx) =>
+      requestService.createMany(tx, {
+        orgId: org.id,
+        userId: user.id,
+        requirements: await categoryService.resolveRequirements(tx, requirements),
+        policyVersion,
+      }),
     );
     return { requests: requests.map(requestService.toRequestSummary) };
   },

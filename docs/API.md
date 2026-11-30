@@ -98,6 +98,7 @@ List endpoints take `?page=1` (default `1`, 25 items per page).
 | 401 | `INVALID_CREDENTIALS` | Wrong email or password | Show "Invalid email or password" |
 | 401 | `INVALID_REFRESH_TOKEN` | Refresh token invalid, expired or already used | Clear tokens and go to login |
 | 403 | `FORBIDDEN` | Signed in, but this role can't do this | Show "not allowed" |
+| 403 | `CAPTCHA_FAILED` | `IdentityToken` was rejected (invalid, expired or already used) | Reset the Turnstile widget; keep form values; let the user retry |
 | 404 | `NOT_FOUND` | The record doesn't exist **or belongs to another company** | Show "not available" |
 | 409 | `EMAIL_TAKEN` | Registration email already has an account | Show it on the email field |
 | 409 | `INVALID_TRANSITION` | Action not allowed in the request's or intro's current state | Refetch the record and show the new state |
@@ -105,6 +106,7 @@ List endpoints take `?page=1` (default `1`, 25 items per page).
 | 409 | `CONFLICT` | Two requests collided on a unique value | Retry |
 | 500 | `INTERNAL_ERROR` | Unexpected server error | Keep form values; show a generic error |
 | 503 | `VERIFICATION_UNAVAILABLE` | Registration numbers couldn't be checked right now | Keep form values; ask the user to retry |
+| 503 | `CAPTCHA_UNAVAILABLE` | `IdentityToken` couldn't be checked right now | Reset the Turnstile widget; keep form values; ask the user to retry |
 
 ---
 
@@ -187,6 +189,7 @@ GSTIN, PAN and Udyam are verified inside this call. See [COMPANY-REGISTRATION-VE
 | Companies | `GET /admin/companies?page=` |
 | Users & Access | `GET /admin/users?page=` |
 | Activity | `GET /admin/activity?visibility=&q=&type=&page=` |
+| Categories | `GET /admin/categories`, `POST /admin/categories`, `PATCH /admin/categories/:categoryId`, `POST /admin/categories/:categoryId/subcategories`, `PATCH /admin/categories/:categoryId/subcategories/:subcategoryId`. See [CATEGORIES.md](CATEGORIES.md) |
 | Contact messages | `GET /admin/contact-submissions?status=&page=`, `GET /admin/contact-submissions/:submissionId`, `PATCH /admin/contact-submissions/:submissionId/status`. See [ADMIN-CONTACT-SUBMISSIONS.md](ADMIN-CONTACT-SUBMISSIONS.md) |
 
 **Admin request detail actions.** After each one, refetch `GET /admin/requests/:requestId`, because statuses can change automatically:
@@ -239,6 +242,7 @@ Public. Creates the user account, the company (with the user as `owner`), and 1-
 | `org.registration.udyamNumber` | Optional. `""` or `^UDYAM-[A-Z]{2}-\d{2}-\d{7}$` |
 | `requirements` | Array of 1-10; see [Requirement fields](#requirement-fields) |
 | `policyVersion` | 1-64. The terms/privacy version the user agreed to |
+| `IdentityToken` | Required. The Cloudflare Turnstile token from the widget, max 2048. See [Captcha](#captcha) |
 
 ```sh
 curl -X POST "$BASE/auth/company-registration" \
@@ -264,8 +268,8 @@ curl -X POST "$BASE/auth/company-registration" \
       {
         "categoryId": "cat-01",
         "subcategoryId": "cat-01-sub-03",
-        "categoryLabel": "Accounting & Finance",
-        "subcategoryLabel": "Tax compliance",
+        "categoryLabel": "Corporate Strategy & Business Advisory",
+        "subcategoryLabel": "Business Development",
         "customCategory": "",
         "customSubcategory": "",
         "title": "Review our GST filings",
@@ -305,7 +309,8 @@ curl -X POST "$BASE/auth/company-registration" \
         "industriesServed": []
       }
     ],
-    "policyVersion": "2026-11-01"
+    "policyVersion": "2026-11-01",
+    "IdentityToken": "<TURNSTILE_TOKEN>"
   }'
 ```
 
@@ -354,8 +359,8 @@ curl -X POST "$BASE/auth/company-registration" \
         "status": "submitted",
         "categoryId": "cat-01",
         "subcategoryId": "cat-01-sub-03",
-        "categoryLabel": "Accounting & Finance",
-        "subcategoryLabel": "Tax compliance",
+        "categoryLabel": "Corporate Strategy & Business Advisory",
+        "subcategoryLabel": "Business Development",
         "createdAt": "2026-11-25T08:34:22.904Z",
         "updatedAt": "2026-11-25T08:34:22.904Z"
       },
@@ -428,11 +433,12 @@ Public. Used for both company users and admins.
 |---|---|
 | `email` | Valid email (case doesn't matter) |
 | `password` | 1-128 |
+| `IdentityToken` | Required. The Cloudflare Turnstile token from the widget, max 2048. See [Captcha](#captcha) |
 
 ```sh
 curl -X POST "$BASE/auth/login" \
   -H "Content-Type: application/json" \
-  -d '{ "email": "admin@nexora.com", "password": "Password@123" }'
+  -d '{ "email": "admin@nexora.com", "password": "Password@123", "IdentityToken": "<TURNSTILE_TOKEN>" }'
 ```
 
 **200 OK**
@@ -466,6 +472,18 @@ A company user gets the same shape, with `isPlatformAdmin: false` and their comp
 
 ```json
 { "success": false, "message": "Invalid email or password", "error": { "code": "INVALID_CREDENTIALS" } }
+```
+
+#### Captcha
+
+`/auth/login` and `/auth/company-registration` both need `IdentityToken`, the token from the Cloudflare Turnstile widget. The token is checked before anything else. Each token works only once, so reset the widget after every attempt.
+
+```json
+// 403: the token was rejected
+{ "success": false, "message": "Verification failed. Please try again.", "error": { "code": "CAPTCHA_FAILED" } }
+
+// 503: the token couldn't be checked right now
+{ "success": false, "message": "This is unavailable right now. Please try again shortly.", "error": { "code": "CAPTCHA_UNAVAILABLE" } }
 ```
 
 ### 3.3 Refresh tokens — `POST /auth/refresh`
@@ -612,8 +630,8 @@ curl "$BASE/company/$ORG_ID/dashboard" -H "Authorization: Bearer $TOKEN"
         "status": "submitted",
         "categoryId": "cat-01",
         "subcategoryId": "cat-01-sub-03",
-        "categoryLabel": "Accounting & Finance",
-        "subcategoryLabel": "Tax compliance",
+        "categoryLabel": "Corporate Strategy & Business Advisory",
+        "subcategoryLabel": "Business Development",
         "createdAt": "2026-11-25T08:34:22.904Z",
         "updatedAt": "2026-11-25T08:34:22.904Z"
       }
@@ -731,8 +749,8 @@ curl -X POST "$BASE/company/$ORG_ID/requests" \
       {
         "categoryId": "cat-01",
         "subcategoryId": "cat-01-sub-03",
-        "categoryLabel": "Accounting & Finance",
-        "subcategoryLabel": "Tax compliance",
+        "categoryLabel": "Corporate Strategy & Business Advisory",
+        "subcategoryLabel": "Business Development",
         "title": "Cold-chain audit",
         "description": "We need a specialist to review our GST filings before the next audit.",
         "intake": {
@@ -764,8 +782,8 @@ curl -X POST "$BASE/company/$ORG_ID/requests" \
         "status": "submitted",
         "categoryId": "cat-01",
         "subcategoryId": "cat-01-sub-03",
-        "categoryLabel": "Accounting & Finance",
-        "subcategoryLabel": "Tax compliance",
+        "categoryLabel": "Corporate Strategy & Business Advisory",
+        "subcategoryLabel": "Business Development",
         "createdAt": "2026-11-25T08:34:23.271Z",
         "updatedAt": "2026-11-25T08:34:23.271Z"
       }
@@ -796,8 +814,8 @@ curl "$BASE/company/$ORG_ID/requests?page=1" -H "Authorization: Bearer $TOKEN"
         "status": "submitted",
         "categoryId": "cat-01",
         "subcategoryId": "cat-01-sub-03",
-        "categoryLabel": "Accounting & Finance",
-        "subcategoryLabel": "Tax compliance",
+        "categoryLabel": "Corporate Strategy & Business Advisory",
+        "subcategoryLabel": "Business Development",
         "createdAt": "2026-11-25T08:34:23.271Z",
         "updatedAt": "2026-11-25T08:34:23.271Z"
       },
@@ -837,8 +855,8 @@ curl "$BASE/company/$ORG_ID/requests/$REQUEST_ID" -H "Authorization: Bearer $TOK
       "status": "discussion",
       "categoryId": "cat-01",
       "subcategoryId": "cat-01-sub-03",
-      "categoryLabel": "Accounting & Finance",
-      "subcategoryLabel": "Tax compliance",
+      "categoryLabel": "Corporate Strategy & Business Advisory",
+      "subcategoryLabel": "Business Development",
       "createdAt": "2026-11-25T08:34:22.904Z",
       "updatedAt": "2026-11-25T08:34:23.669Z",
       "description": "We need a specialist to review our GST filings before the next audit.",
@@ -992,8 +1010,8 @@ curl "$BASE/admin/dashboard" -H "Authorization: Bearer $TOKEN"
         "status": "submitted",
         "categoryId": "cat-01",
         "subcategoryId": "cat-01-sub-03",
-        "categoryLabel": "Accounting & Finance",
-        "subcategoryLabel": "Tax compliance",
+        "categoryLabel": "Corporate Strategy & Business Advisory",
+        "subcategoryLabel": "Business Development",
         "createdAt": "2026-11-25T08:34:22.904Z",
         "updatedAt": "2026-11-25T08:34:22.904Z",
         "company": { "id": "ad8a56a8-021f-40fa-8d30-7fe6256da882", "name": "Halden Foods" },
@@ -1049,8 +1067,8 @@ curl "$BASE/admin/requests?status=submitted&assignee=unassigned&page=1" -H "Auth
         "status": "submitted",
         "categoryId": "cat-01",
         "subcategoryId": "cat-01-sub-03",
-        "categoryLabel": "Accounting & Finance",
-        "subcategoryLabel": "Tax compliance",
+        "categoryLabel": "Corporate Strategy & Business Advisory",
+        "subcategoryLabel": "Business Development",
         "createdAt": "2026-11-25T08:34:22.904Z",
         "updatedAt": "2026-11-25T08:34:22.904Z",
         "company": { "id": "ad8a56a8-021f-40fa-8d30-7fe6256da882", "name": "Halden Foods" },
@@ -1101,8 +1119,8 @@ curl "$BASE/admin/requests/$REQUEST_ID" -H "Authorization: Bearer $TOKEN"
       "status": "discussion",
       "categoryId": "cat-01",
       "subcategoryId": "cat-01-sub-03",
-      "categoryLabel": "Accounting & Finance",
-      "subcategoryLabel": "Tax compliance",
+      "categoryLabel": "Corporate Strategy & Business Advisory",
+      "subcategoryLabel": "Business Development",
       "createdAt": "2026-11-25T08:34:22.904Z",
       "updatedAt": "2026-11-25T08:34:23.669Z",
       "description": "We need a specialist to review our GST filings before the next audit.",
@@ -1258,8 +1276,8 @@ curl -X PATCH "$BASE/admin/requests/$REQUEST_ID/status" \
     "status": "under_review",
     "categoryId": "cat-01",
     "subcategoryId": "cat-01-sub-03",
-    "categoryLabel": "Accounting & Finance",
-    "subcategoryLabel": "Tax compliance",
+    "categoryLabel": "Corporate Strategy & Business Advisory",
+    "subcategoryLabel": "Business Development",
     "createdAt": "2026-11-25T08:34:22.904Z",
     "updatedAt": "2026-11-25T08:34:23.459Z",
     "company": { "id": "ad8a56a8-021f-40fa-8d30-7fe6256da882", "name": "Halden Foods" },
@@ -1297,8 +1315,8 @@ curl -X PATCH "$BASE/admin/requests/$REQUEST_ID/assignment" \
     "status": "shortlisted",
     "categoryId": "cat-01",
     "subcategoryId": "cat-01-sub-03",
-    "categoryLabel": "Accounting & Finance",
-    "subcategoryLabel": "Tax compliance",
+    "categoryLabel": "Corporate Strategy & Business Advisory",
+    "subcategoryLabel": "Business Development",
     "createdAt": "2026-11-25T08:34:22.904Z",
     "updatedAt": "2026-11-25T08:34:23.523Z",
     "company": { "id": "ad8a56a8-021f-40fa-8d30-7fe6256da882", "name": "Halden Foods" },
@@ -1671,10 +1689,10 @@ Used by `requirements[]` in registration and in `POST /company/:orgId/requests`.
 
 | Field | Required | Rules |
 |---|---|---|
-| `categoryId` | yes | 1-48. A category ID from the frontend catalogue, or `other` |
-| `subcategoryId` | yes | 1-48. A subcategory ID, `other`, or `not-specified`. With `categoryId: "other"` it must be `other` or `not-specified` |
-| `categoryLabel` | when `categoryId` is not `other` | 0-120. The category's display name |
-| `subcategoryLabel` | when `subcategoryId` is a real ID | 0-120. The subcategory's display name |
+| `categoryId` | yes | 1-48. An active category ID from `GET /categories`, or `other` |
+| `subcategoryId` | yes | 1-48. An active subcategory ID of the chosen category, `other`, or `not-specified`. With `categoryId: "other"` it must be `other` or `not-specified` |
+| `categoryLabel` | when `categoryId` is not `other` | 0-120. The category's display name. The stored label is taken from the catalogue |
+| `subcategoryLabel` | when `subcategoryId` is a real ID | 0-120. The subcategory's display name. The stored label is taken from the catalogue |
 | `customCategory` | only when `categoryId` is `other` | 1-120 when required; must be empty otherwise |
 | `customSubcategory` | only when `subcategoryId` is `other` | 1-120 when required; must be empty otherwise |
 | `title` | yes | 4-140 |
@@ -1703,6 +1721,8 @@ How categories are stored:
 | `cat-01` + `other` + `customSubcategory` | Category ID and label; `subcategoryId` `null`; `subcategoryLabel` = your custom text |
 | `other` + `not-specified` + `customCategory` | Both IDs `null`; `categoryLabel` = your custom text |
 | `other` + `other` + both custom fields | Both IDs `null`; both labels = your custom text |
+
+If a chosen category or subcategory is unknown, inactive or under another category, nothing is saved and the response is `400 VALIDATION_ERROR` with `requirements.<index>.categoryId` (`Choose an available category.`) or `requirements.<index>.subcategoryId` (`Choose an available subcategory for this category.`). Refetch `GET /categories` and let the user choose again.
 
 `"Other"` in `industriesServed` is replaced by the names from `otherIndustries`, and duplicate names are removed (ignoring case). For example, `["Food & beverage", "Other"]` with `"Cold-chain logistics"` is stored as `["Food & beverage", "Cold-chain logistics"]`.
 
@@ -1807,5 +1827,7 @@ Send these values exactly as written.
 | `intro_drafted` | internal | Intro draft created |
 | `intro_discarded` | internal | Draft discarded |
 | `registration_viewed` | internal | Admin opened request detail with tax IDs (audit) |
+| `category_created` / `category_updated` | internal | Admin created or edited a category. `metadata`: `categoryId`, `fields` |
+| `subcategory_created` / `subcategory_updated` | internal | Admin created or edited a subcategory. `metadata`: `categoryId`, `subcategoryId`, `fields` |
 
 `public` means "visible to that company", not visible to everyone.

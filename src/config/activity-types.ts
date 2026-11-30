@@ -1,4 +1,6 @@
 export const ACTIVITY_TYPES = {
+  categoryCreated: 'category_created',
+  categoryUpdated: 'category_updated',
   companyProfileUpdated: 'company_profile_updated',
   internalNote: 'internal_note',
   introAccepted: 'intro_accepted',
@@ -11,4 +13,6 @@ export const ACTIVITY_TYPES = {
   requestAssigned: 'request_assigned',
   requestSubmitted: 'request_submitted',
   statusChanged: 'status_changed',
+  subcategoryCreated: 'subcategory_created',
+  subcategoryUpdated: 'subcategory_updated',
 } as const;

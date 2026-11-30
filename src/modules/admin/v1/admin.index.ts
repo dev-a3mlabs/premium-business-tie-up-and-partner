@@ -3,16 +3,27 @@ import { authenticate, requirePlatformAdmin } from '../../../middlewares/auth.mi
 import { validate } from '../../../middlewares/validate.middleware.js';
 import { pageQuerySchema } from '../../../utils/pagination.js';
 import {
+  categoryParamsSchema,
+  createCategorySchema,
+  createSubcategorySchema,
+  subcategoryParamsSchema,
+  updateCategorySchema,
+  updateSubcategorySchema,
+} from '../../category/v1/category.schema.js';
+import {
   addNote,
   assign,
   changeContactStatus,
   changeStatus,
+  createCategory,
+  createSubcategory,
   discardIntroduction,
   draftIntroduction,
   getContactSubmission,
   getDashboard,
   getRequest,
   listActivity,
+  listCategories,
   listCompanies,
   listContactSubmissions,
   listCoordinators,
@@ -21,6 +32,8 @@ import {
   listUsers,
   recordResponse,
   sendIntroduction,
+  updateCategory,
+  updateSubcategory,
 } from './admin.controller.js';
 import {
   activityQuerySchema,
@@ -77,6 +90,25 @@ router.patch(
   submissionParams,
   validate({ body: contactStatusSchema }),
   changeContactStatus,
+);
+
+const categoryParams = validate({ params: categoryParamsSchema });
+const subcategoryParams = validate({ params: subcategoryParamsSchema });
+
+router.get('/categories', listCategories);
+router.post('/categories', validate({ body: createCategorySchema }), createCategory);
+router.patch('/categories/:categoryId', categoryParams, validate({ body: updateCategorySchema }), updateCategory);
+router.post(
+  '/categories/:categoryId/subcategories',
+  categoryParams,
+  validate({ body: createSubcategorySchema }),
+  createSubcategory,
+);
+router.patch(
+  '/categories/:categoryId/subcategories/:subcategoryId',
+  subcategoryParams,
+  validate({ body: updateSubcategorySchema }),
+  updateSubcategory,
 );
 
 export default router;

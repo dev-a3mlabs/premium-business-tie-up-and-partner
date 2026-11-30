@@ -238,6 +238,44 @@ model ActivityEvent {
   @@map("activity_events")
 }
 
+// The string id is the public id: seeded rows keep ids like "cat-01", new rows get a UUID.
+model Category {
+  id             String   @id @default(uuid()) @db.VarChar(48)
+  slug           String   @unique @db.VarChar(160)
+  name           String   @db.VarChar(120)
+  description    String   @db.VarChar(400)
+  icon           String   @db.VarChar(40)
+  order          Int      @map("sort_order")
+  active         Boolean
+  seoTitle       String   @map("seo_title") @db.VarChar(200)
+  seoDescription String   @map("seo_description") @db.VarChar(400)
+  createdAt      DateTime @default(now()) @map("created_at")
+  updatedAt      DateTime @updatedAt @map("updated_at")
+
+  subcategories Subcategory[]
+
+  @@index([active, order, name, id])
+  @@index([order, name, id])
+  @@map("categories")
+}
+
+model Subcategory {
+  id          String   @id @default(uuid()) @db.VarChar(48)
+  categoryId  String   @map("category_id") @db.VarChar(48)
+  category    Category @relation(fields: [categoryId], references: [id])
+  slug        String   @db.VarChar(160)
+  name        String   @db.VarChar(120)
+  description String   @default("") @db.VarChar(300)
+  order       Int      @map("sort_order")
+  active      Boolean
+  createdAt   DateTime @default(now()) @map("created_at")
+  updatedAt   DateTime @updatedAt @map("updated_at")
+
+  @@unique([categoryId, slug])
+  @@index([categoryId, order, name, id])
+  @@map("subcategories")
+}
+
 model ContactSubmission {
   id           Int           @id @default(autoincrement())
   uuid         String        @unique @default(uuid()) @db.Char(36)

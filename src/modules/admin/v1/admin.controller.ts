@@ -1,6 +1,7 @@
 import type { Request, Response } from 'express';
 import type { AuthRequest } from '../../../middlewares/auth.middleware.js';
 import { sendSuccess } from '../../../utils/response.js';
+import { categoryService } from '../../category/category.service.js';
 import { contactService } from '../../contact/contact.service.js';
 import { adminService } from '../admin.service.js';
 import type { ActivityQuery, ContactSubmissionsQuery, IntroductionsQuery, RequestsQuery } from './admin.schema.js';
@@ -10,6 +11,8 @@ const queryOf = <T>(req: Request) => req.query as unknown as T;
 const requestIdOf = (req: Request) => (req.params as { requestId: string }).requestId;
 const introIdOf = (req: Request) => (req.params as { introId: string }).introId;
 const submissionIdOf = (req: Request) => (req.params as { submissionId: string }).submissionId;
+const categoryIdOf = (req: Request) => (req.params as { categoryId: string }).categoryId;
+const subcategoryIdOf = (req: Request) => (req.params as { subcategoryId: string }).subcategoryId;
 const adminOf = (req: Request) => (req as AuthRequest).user;
 
 export const getDashboard = async (_req: Request, res: Response) => {
@@ -99,4 +102,30 @@ export const getContactSubmission = async (req: Request, res: Response) => {
 export const changeContactStatus = async (req: Request, res: Response) => {
   const data = await contactService.setStatus(adminOf(req), submissionIdOf(req), req.body.status);
   sendSuccess(res, { message: 'Contact submission updated', data });
+};
+
+export const listCategories = async (_req: Request, res: Response) => {
+  const data = await categoryService.listAll();
+  res.set('Cache-Control', 'no-store');
+  sendSuccess(res, { message: 'Categories fetched', data });
+};
+
+export const createCategory = async (req: Request, res: Response) => {
+  const data = await categoryService.createCategory(adminOf(req), req.body);
+  sendSuccess(res, { message: 'Category created', data, statusCode: 201 });
+};
+
+export const updateCategory = async (req: Request, res: Response) => {
+  const data = await categoryService.updateCategory(adminOf(req), categoryIdOf(req), req.body);
+  sendSuccess(res, { message: 'Category updated', data });
+};
+
+export const createSubcategory = async (req: Request, res: Response) => {
+  const data = await categoryService.createSubcategory(adminOf(req), categoryIdOf(req), req.body);
+  sendSuccess(res, { message: 'Subcategory created', data, statusCode: 201 });
+};
+
+export const updateSubcategory = async (req: Request, res: Response) => {
+  const data = await categoryService.updateSubcategory(adminOf(req), categoryIdOf(req), subcategoryIdOf(req), req.body);
+  sendSuccess(res, { message: 'Subcategory updated', data });
 };

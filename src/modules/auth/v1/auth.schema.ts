@@ -11,9 +11,13 @@ const passwordSchema = z
   .max(128)
   .refine((value) => Buffer.byteLength(value) <= 72, 'Password is too long');
 
+// Cloudflare Turnstile tokens are at most 2048 characters.
+const identityTokenSchema = z.string().trim().min(1, 'Identity token is required').max(2048);
+
 export const loginSchema = z.strictObject({
   email: emailSchema,
   password: z.string().min(1).max(128),
+  IdentityToken: identityTokenSchema,
 });
 
 export const refreshTokenSchema = z.strictObject({
@@ -29,6 +33,7 @@ export const companyRegistrationSchema = z.strictObject({
   org: organizationRegistrationSchema,
   requirements: requirementsSchema,
   policyVersion: policyVersionSchema,
+  IdentityToken: identityTokenSchema,
 });
 
 export type LoginInput = z.output<typeof loginSchema>;

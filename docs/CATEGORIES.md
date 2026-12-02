@@ -72,8 +72,8 @@ curl "$BASE/categories"
 | `icon` | One of the frontend icon keys: `accounting agriculture ai analytics automotive banking bpo branding cloud compliance construction consulting cx digital-marketing ecommerce ehs energy engineering facilities finance franchise fundraising healthcare hr insurance legal logistics manufacturing payments pharma pr procurement realestate retail sales security social software strategy telecom trade training translation travel wealth` |
 | `order` | Whole number, 0 or more. Smaller comes first; ties are allowed |
 | `active` | `false` hides the category and its subcategories from the public list and from new submissions |
-| `seoTitle` | Set by the server: `<name> — Find Specialists \| Nexora` |
-| `seoDescription` | Set by the server. Seeded categories have written SEO text (can be several sentences); a new category starts with its `description`. Editing `description` later does not change it |
+| `seoTitle` | Set by the server on create: `<name> — Find Specialists \| Nexora`. Editable with PATCH, 1-200 |
+| `seoDescription` | Set by the server on create. Seeded categories have written SEO text (can be several sentences); a new category starts with its `description`. Editing `description` later does not change it. Editable with PATCH, 1-1000 |
 
 `CategoryWithSubcategories` is a `Category` plus `subcategories: Subcategory[]`.
 
@@ -93,10 +93,10 @@ curl "$BASE/categories"
 
 - **Create category:** needs `name`, `description`, `icon`, `order`, `active`.
 - **Create subcategory:** needs `name`, `order`, `active`; `description` is optional.
-- **PATCH:** send only the fields to change, at least one. `false`, `0` and `""` are real values. `null`, unknown fields, and `id`, `categoryId`, `slug`, `seoTitle` or `seoDescription` return `400 VALIDATION_ERROR`.
+- **PATCH:** send only the fields to change, at least one. `false`, `0` and `""` are real values. `null`, unknown fields, and `id`, `categoryId` or `slug` return `400 VALIDATION_ERROR`. A category PATCH also accepts `seoTitle` and `seoDescription`.
 - Every create and update returns the whole saved record. A category response has no `subcategories`, so keep the children you already have when you replace it in the tree.
 - **Slugs:** made from the name (lowercase, every run of other characters becomes `-`). If it's taken, `-2`, `-3`, … is added. Two categories may share a display name.
-- **Rename:** updates `name` and `seoTitle`. The `slug` and URL stay the same, and briefs already submitted keep their old labels.
+- **Rename:** updates `name` and regenerates `seoTitle`, unless `seoTitle` is sent in the same PATCH. The `slug` and URL stay the same, and briefs already submitted keep their old labels.
 - **Hide or show:** `PATCH { "active": false }` or `{ "active": true }`. Hiding a category doesn't change its subcategories' flags, so showing it again brings back only the subcategories that are still active. Subcategories under a hidden category can still be edited.
 - **No deleting:** IDs and slugs are never reused.
 - **Audit:** every write is recorded in `GET /admin/activity` as an internal event (`category_created`, `category_updated`, `subcategory_created`, `subcategory_updated`) with the admin, the IDs and the changed fields.

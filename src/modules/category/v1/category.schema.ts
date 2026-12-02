@@ -31,7 +31,14 @@ const subcategoryFields = {
 
 export const createCategorySchema = z.strictObject(categoryFields);
 
-export const updateCategorySchema = z.strictObject(categoryFields).partial().refine(notEmpty, NOT_EMPTY_MESSAGE);
+export const updateCategorySchema = z
+  .strictObject({
+    ...categoryFields,
+    seoTitle: z.string().trim().min(1).max(200),
+    seoDescription: z.string().trim().min(1).max(1000),
+  })
+  .partial()
+  .refine(notEmpty, NOT_EMPTY_MESSAGE);
 
 export const createSubcategorySchema = z.strictObject({
   ...subcategoryFields,

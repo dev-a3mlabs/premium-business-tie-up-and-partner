@@ -65,13 +65,13 @@ export const categoryService = {
     }),
 
   // The slug never changes, so the public URL stays the same after a rename.
-  // seoDescription is written content, so a description edit leaves it as it is.
+  // A rename regenerates seoTitle unless one is sent; a description edit never touches seoDescription.
   updateCategory: (admin: User, categoryId: string, input: UpdateCategoryInput) =>
     withTransaction(async (tx) => {
       await findCategoryOrThrow(tx, categoryId);
       const category = await categoryRepository.updateCategory(tx, categoryId, {
         ...input,
-        ...(input.name !== undefined && { seoTitle: seoTitle(input.name) }),
+        ...(input.name !== undefined && input.seoTitle === undefined && { seoTitle: seoTitle(input.name) }),
       });
       await recordChange(tx, admin, ACTIVITY_TYPES.categoryUpdated, `Category "${category.name}" updated.`, {
         categoryId,

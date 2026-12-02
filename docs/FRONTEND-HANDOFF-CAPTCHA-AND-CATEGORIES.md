@@ -145,8 +145,8 @@ type Category = {
   icon: string;          // key from src/lib/icons.tsx
   order: number;
   active: boolean;
-  seoTitle: string;      // set by the backend: "<name> — Find Specialists | Nexora"
-  seoDescription: string; // set by the backend; written SEO text for seeded categories, the description for new ones; not changed by description edits
+  seoTitle: string;      // "<name> — Find Specialists | Nexora" on create; editable with PATCH
+  seoDescription: string; // written SEO text for seeded categories, the description for new ones; not changed by description edits; editable with PATCH
 };
 
 type Subcategory = {
@@ -173,6 +173,8 @@ type CategoryWithSubcategories = Category & { subcategories: Subcategory[] };
 | `icon` | Required on create. One of the icon keys below | — |
 | `order` | Required on create. Whole number ≥ 0 | Required on create. Whole number ≥ 0 |
 | `active` | Required on create. Boolean | Required on create. Boolean |
+| `seoTitle` | PATCH only. 1-200 | — |
+| `seoDescription` | PATCH only. 1-1000 | — |
 
 Allowed `icon` keys (the same as the frontend `ICONS` registry):
 
@@ -186,12 +188,12 @@ realestate retail sales security social software strategy telecom trade training
 **Rules**
 
 - **PATCH:** send only the fields that changed, at least one. `false`, `0` and `""` are fine.
-- **Rejected with 400:** sending `null`, an empty body, unknown fields, or `id`, `categoryId`, `slug`, `seoTitle`, `seoDescription`. The backend sets those.
+- **Rejected with 400:** sending `null`, an empty body, unknown fields, or `id`, `categoryId`, `slug`. The backend sets those.
 - **Reorder:** PATCH `{ "order": n }`.
 - **Hide or show:** PATCH `{ "active": false }` or `{ "active": true }`. There is **no delete**.
   - Hiding a category does **not** change its subcategories' flags. Showing it again brings back only the subcategories that are still active.
   - Subcategories of a hidden category can still be edited.
-- **Rename:** changes `name` and `seoTitle`. The **slug and public URL stay the same**.
+- **Rename:** changes `name` and regenerates `seoTitle`, unless `seoTitle` is sent in the same PATCH. The **slug and public URL stay the same**.
 - **Duplicate names** are allowed. The backend adds `-2`, `-3` to the slug.
 - **Responses** contain the full saved record. Replace the matching row in your cached tree. A category response has **no `subcategories`**, so keep the children you already have when you replace it.
 - **Moving subcategories:** not possible. `categoryId` comes from the URL.

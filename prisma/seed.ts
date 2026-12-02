@@ -58,6 +58,19 @@ const seedCategories = async () => {
     prisma.subcategory.createMany({ data: subcategories.filter((row) => !subcategoryIds.has(row.id!)) }),
   ]);
   logger.info(`Categories seeded: ${addedCategories.count} categories, ${addedSubcategories.count} subcategories added`);
+
+  // Rows seeded before the written SEO texts still have seoDescription = description; only those are updated,
+  // so a rerun and categories already edited by an admin are left alone.
+  const updates = await prisma.$transaction(
+    categories.map((row) =>
+      prisma.category.updateMany({
+        where: { id: row.id, seoDescription: row.description, NOT: { seoDescription: row.seoDescription } },
+        data: { seoDescription: row.seoDescription },
+      }),
+    ),
+  );
+  const updated = updates.reduce((sum, result) => sum + result.count, 0);
+  logger.info(`Category SEO descriptions updated: ${updated}`);
 };
 
 const seed = async () => {

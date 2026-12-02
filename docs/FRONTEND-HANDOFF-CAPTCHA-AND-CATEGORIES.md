@@ -146,7 +146,7 @@ type Category = {
   order: number;
   active: boolean;
   seoTitle: string;      // set by the backend: "<name> — Find Specialists | Nexora"
-  seoDescription: string; // set by the backend: same as description
+  seoDescription: string; // set by the backend; written SEO text for seeded categories, the description for new ones; not changed by description edits
 };
 
 type Subcategory = {

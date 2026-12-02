@@ -248,7 +248,7 @@ model Category {
   order          Int      @map("sort_order")
   active         Boolean
   seoTitle       String   @map("seo_title") @db.VarChar(200)
-  seoDescription String   @map("seo_description") @db.VarChar(400)
+  seoDescription String   @map("seo_description") @db.Text
   createdAt      DateTime @default(now()) @map("created_at")
   updatedAt      DateTime @updatedAt @map("updated_at")
 

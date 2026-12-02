@@ -73,7 +73,7 @@ curl "$BASE/categories"
 | `order` | Whole number, 0 or more. Smaller comes first; ties are allowed |
 | `active` | `false` hides the category and its subcategories from the public list and from new submissions |
 | `seoTitle` | Set by the server: `<name> — Find Specialists \| Nexora` |
-| `seoDescription` | Set by the server: same as `description` |
+| `seoDescription` | Set by the server. Seeded categories have written SEO text (can be several sentences); a new category starts with its `description`. Editing `description` later does not change it |
 
 `CategoryWithSubcategories` is a `Category` plus `subcategories: Subcategory[]`.
 
